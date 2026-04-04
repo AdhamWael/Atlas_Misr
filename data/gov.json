@@ -1,0 +1,2634 @@
+{
+    "governorates": [
+        {
+            "id": "gov_01",
+            "translations": {
+                "en": {
+                    "name": "Cairo",
+                    "capital": "Cairo",
+                    "type": "National capital",
+                    "importance": "Political center",
+                    "historicalLink": "Islamic Egypt",
+                    "keySites": "Egyptian Museum",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "National capital",
+                    "period": "Fatimid (969 CE)",
+                    "shortHistory": "Founded by Fatimids, became Egypt's main capital.",
+                    "majorEvents": "Islamic and modern events",
+                    "regionType": "Urban",
+                    "associatedDeity": "None (primarily Islamic era city)",
+                    "nileRelation": "Located on the east bank of the Nile, depended on it for water and transport",
+                    "economicBase": "Trade, administration, crafts, and later modern services",
+                    "educationalReferences": "Al-Azhar University, Egyptian Museum collections",
+                    "symbol": "Citadel of Saladin",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Saladin",
+                        "Al-Muizz li-Din Allah"
+                    ],
+                    "alternateNames": [
+                        "Al-Qahira",
+                        "Misr"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Fustat",
+                        "Heliopolis"
+                    ]
+                },
+                "ar": {
+                    "name": "القاهرة",
+                    "capital": "القاهرة",
+                    "type": "عاصمة وطنية",
+                    "importance": "مركز سياسي",
+                    "historicalLink": "مصر الإسلامية",
+                    "keySites": "المتحف المصري",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "عاصمة وطنية",
+                    "period": "الفاطميون (969 م)",
+                    "shortHistory": "أسسها الفاطميون وأصبحت العاصمة الرئيسية لمصر.",
+                    "majorEvents": "أحداث إسلامية وحديثة",
+                    "regionType": "حضري",
+                    "associatedDeity": "لا يوجد (مدينة إسلامية بالأساس)",
+                    "nileRelation": "تقع على الضفة الشرقية للنيل واعتمدت عليه في المياه والنقل",
+                    "economicBase": "التجارة، الإدارة، الحرف، والخدمات الحديثة",
+                    "educationalReferences": "الأزهر الشريف، المتحف المصري",
+                    "symbol": "قلعة صلاح الدين",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "صلاح الدين الأيوبي",
+                        "المعز لدين الله الفاطمي"
+                    ],
+                    "alternateNames": [
+                        "القاهرة المعزية",
+                        "مصر"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الفسطاط",
+                        "هليوبوليس (عين شمس)"
+                    ]
+                },
+                "de": {
+                    "name": "Kairo",
+                    "capital": "Kairo",
+                    "type": "Nationale Hauptstadt",
+                    "importance": "Politisches Zentrum",
+                    "historicalLink": "Islamisches Ägypten",
+                    "keySites": "Ägyptisches Museum",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "Nationale Hauptstadt",
+                    "period": "Fatimidisch (969 n. Chr.)",
+                    "shortHistory": "Von den Fatimiden gegründet, wurde sie zur Hauptstadt Ägyptens.",
+                    "majorEvents": "Islamische und moderne Ereignisse",
+                    "regionType": "Urban",
+                    "associatedDeity": "Keine (hauptsächlich islamische Stadt)",
+                    "nileRelation": "Liegt am Ostufer des Nils und war von ihm abhängig",
+                    "economicBase": "Handel, Verwaltung, Handwerk und moderne Dienstleistungen",
+                    "educationalReferences": "Al-Azhar-Universität, Ägyptisches Museum",
+                    "symbol": "Zitadelle von Saladin",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Saladin",
+                        "Al-Muizz li-Din Allah"
+                    ],
+                    "alternateNames": [
+                        "Al-Qahira",
+                        "Misr"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Fustat",
+                        "Heliopolis"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_02",
+            "translations": {
+                "en": {
+                    "name": "Giza",
+                    "capital": "Giza",
+                    "type": "Historic",
+                    "importance": "Ancient royal",
+                    "historicalLink": "Memphis region",
+                    "keySites": "Pyramids",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "Historical capital region",
+                    "period": "Old Kingdom",
+                    "shortHistory": "Part of ancient Memphis region.",
+                    "majorEvents": "Pyramid age",
+                    "regionType": "Desert edge",
+                    "associatedDeity": "Ra (linked through nearby Heliopolis) and Osiris (afterlife beliefs)",
+                    "nileRelation": "Located west of the Nile, symbolizing the land of the dead; relied on Nile for transport of stones",
+                    "economicBase": "Royal construction projects, labor organization, stone quarrying",
+                    "educationalReferences": "Giza Plateau studies, Pyramid Texts, archaeological research",
+                    "symbol": "Great Pyramid of Khufu",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Khufu",
+                        "Khafre",
+                        "Menkaure"
+                    ],
+                    "alternateNames": [
+                        "Gizeh",
+                        "Ancient Memphis Necropolis"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Memphis",
+                        "Saqqara",
+                        "Heliopolis"
+                    ]
+                },
+                "ar": {
+                    "name": "الجيزة",
+                    "capital": "الجيزة",
+                    "type": "تاريخية",
+                    "importance": "ملكية قديمة",
+                    "historicalLink": "منطقة منف",
+                    "keySites": "الأهرامات",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "منطقة عاصمة تاريخية",
+                    "period": "الدولة القديمة",
+                    "shortHistory": "جزء من منطقة منف القديمة.",
+                    "majorEvents": "عصر الأهرامات",
+                    "regionType": "حافة الصحراء",
+                    "associatedDeity": "رع (مرتبط بهليوبوليس القريبة) وأوزيريس (عقيدة العالم الآخر)",
+                    "nileRelation": "تقع غرب النيل كرمز لعالم الموتى واعتمدت عليه في نقل الأحجار",
+                    "economicBase": "مشاريع البناء الملكية، تنظيم العمال، استخراج الأحجار",
+                    "educationalReferences": "دراسات هضبة الجيزة، نصوص الأهرام، الأبحاث الأثرية",
+                    "symbol": "الهرم الأكبر لخوفو",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "خوفو",
+                        "خفرع",
+                        "منقرع"
+                    ],
+                    "alternateNames": [
+                        "جيزة",
+                        "جبانة منف"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "منف",
+                        "سقارة",
+                        "هليوبوليس (عين شمس)"
+                    ]
+                },
+                "de": {
+                    "name": "Gizeh",
+                    "capital": "Gizeh",
+                    "type": "Historisch",
+                    "importance": "Altes Königtum",
+                    "historicalLink": "Memphis-Region",
+                    "keySites": "Pyramiden",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "Historische Hauptstadtregion",
+                    "period": "Altes Reich",
+                    "shortHistory": "Teil der antiken Memphis-Region.",
+                    "majorEvents": "Pyramidenzeitalter",
+                    "regionType": "Wüstenrand",
+                    "associatedDeity": "Ra (durch das nahe Heliopolis) und Osiris (Jenseitsglaube)",
+                    "nileRelation": "Westlich des Nils gelegen, symbolisch für das Totenreich; abhängig vom Nil für Transport",
+                    "economicBase": "Königliche Bauprojekte, Arbeitsorganisation, Steinabbau",
+                    "educationalReferences": "Studien zum Gizeh-Plateau, Pyramidentexte, archäologische Forschung",
+                    "symbol": "Große Pyramide des Cheops",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Cheops",
+                        "Chephren",
+                        "Mykerinos"
+                    ],
+                    "alternateNames": [
+                        "Gizeh",
+                        "Nekropole von Memphis"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Memphis",
+                        "Sakkara",
+                        "Heliopolis"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_03",
+            "translations": {
+                "en": {
+                    "name": "Alexandria",
+                    "capital": "Alexandria",
+                    "type": "Historic capital",
+                    "importance": "Trade and culture",
+                    "historicalLink": "Greek Egypt",
+                    "keySites": "Library of Alexandria",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "National capital (Hellenistic)",
+                    "period": "Ptolemaic",
+                    "shortHistory": "Founded by Alexander the Great.",
+                    "majorEvents": "Roman conquest",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Serapis (Greco-Egyptian deity), Isis",
+                    "nileRelation": "Connected to the Nile through canals; served as a Mediterranean outlet for Nile trade",
+                    "economicBase": "Maritime trade, scholarship, crafts, and administration",
+                    "educationalReferences": "Library of Alexandria, Mouseion, classical texts",
+                    "symbol": "Lighthouse of Alexandria (Pharos)",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Alexander the Great",
+                        "Cleopatra VII",
+                        "Ptolemy I"
+                    ],
+                    "alternateNames": [
+                        "Alexandria ad Aegyptum",
+                        "Rakotis"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Nile Delta",
+                        "Canopus",
+                        "Memphis"
+                    ]
+                },
+                "ar": {
+                    "name": "الإسكندرية",
+                    "capital": "الإسكندرية",
+                    "type": "عاصمة تاريخية",
+                    "importance": "التجارة والثقافة",
+                    "historicalLink": "مصر اليونانية",
+                    "keySites": "مكتبة الإسكندرية",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "عاصمة وطنية (هيلينستية)",
+                    "period": "البطلمي",
+                    "shortHistory": "أسسها الإسكندر الأكبر.",
+                    "majorEvents": "الفتح الروماني",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "سيرابيس (إله يوناني-مصري)، إيزيس",
+                    "nileRelation": "مرتبطة بالنيل عبر القنوات وكانت منفذًا بحريًا لتجارة النيل",
+                    "economicBase": "التجارة البحرية، العلم، الحرف، والإدارة",
+                    "educationalReferences": "مكتبة الإسكندرية، الموسيون، النصوص الكلاسيكية",
+                    "symbol": "منارة الإسكندرية (فاروس)",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "الإسكندر الأكبر",
+                        "كليوباترا السابعة",
+                        "بطليموس الأول"
+                    ],
+                    "alternateNames": [
+                        "الإسكندرية المصرية",
+                        "راكوتيس"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "دلتا النيل",
+                        "كانوب",
+                        "منف"
+                    ]
+                },
+                "de": {
+                    "name": "Alexandria",
+                    "capital": "Alexandria",
+                    "type": "Historische Hauptstadt",
+                    "importance": "Handel und Kultur",
+                    "historicalLink": "Griechisches Ägypten",
+                    "keySites": "Bibliothek von Alexandria",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Nationale Hauptstadt (Hellenistisch)",
+                    "period": "Ptolemäisch",
+                    "shortHistory": "Von Alexander dem Großen gegründet.",
+                    "majorEvents": "Römische Eroberung",
+                    "regionType": "Küste",
+                    "associatedDeity": "Serapis (griechisch-ägyptische Gottheit), Isis",
+                    "nileRelation": "Über Kanäle mit dem Nil verbunden; wichtiger Handelsausgang zum Mittelmeer",
+                    "economicBase": "Seehandel, Wissenschaft, Handwerk und Verwaltung",
+                    "educationalReferences": "Bibliothek von Alexandria, Mouseion, klassische Texte",
+                    "symbol": "Leuchtturm von Alexandria (Pharos)",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Alexander der Große",
+                        "Kleopatra VII.",
+                        "Ptolemaios I."
+                    ],
+                    "alternateNames": [
+                        "Alexandria ad Aegyptum",
+                        "Rakotis"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Nildelta",
+                        "Kanopus",
+                        "Memphis"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_04",
+            "translations": {
+                "en": {
+                    "name": "Dakahlia",
+                    "capital": "Mansoura",
+                    "type": "Agricultural",
+                    "importance": "Delta farming",
+                    "historicalLink": "Medieval battle",
+                    "keySites": "Mosques",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Important Delta farming region.",
+                    "majorEvents": "Battle of Mansoura",
+                    "regionType": "Delta",
+                    "associatedDeity": "Wadjet (cobra goddess of the Delta)",
+                    "nileRelation": "Located in the Nile Delta, enriched by its branches and annual flooding",
+                    "economicBase": "Agriculture (rice, wheat, cotton), irrigation-based farming",
+                    "educationalReferences": "Regional agricultural studies, Delta irrigation systems",
+                    "symbol": "Nile branches and green farmlands",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Louis IX (captured at Mansoura)",
+                        "Ibrahim Pasha"
+                    ],
+                    "alternateNames": [
+                        "Eastern Delta region"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Damietta",
+                        "Sharqia",
+                        "Gharbia"
+                    ]
+                },
+                "ar": {
+                    "name": "الدقهلية",
+                    "capital": "المنصورة",
+                    "type": "زراعية",
+                    "importance": "زراعة الدلتا",
+                    "historicalLink": "المعركة الوسيطة",
+                    "keySites": "المساجد",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة زراعية مهمة في الدلتا.",
+                    "majorEvents": "معركة المنصورة",
+                    "regionType": "الدلتا",
+                    "associatedDeity": "واجيت (إلهة الكوبرا في الدلتا)",
+                    "nileRelation": "تقع في دلتا النيل وتغذيها فروعه والفيضانات السنوية",
+                    "economicBase": "الزراعة (الأرز، القمح، القطن) ونظم الري",
+                    "educationalReferences": "دراسات زراعية إقليمية، نظم ري الدلتا",
+                    "symbol": "فروع النيل والأراضي الخضراء",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "لويس التاسع",
+                        "إبراهيم باشا"
+                    ],
+                    "alternateNames": [
+                        "شرق الدلتا"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "دمياط",
+                        "الشرقية",
+                        "الغربية"
+                    ]
+                },
+                "de": {
+                    "name": "Dakahlia",
+                    "capital": "Mansoura",
+                    "type": "Landwirtschaftlich",
+                    "importance": "Deltalandwirtschaft",
+                    "historicalLink": "Mittelalterliche Schlacht",
+                    "keySites": "Moscheen",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Wichtige Landwirtschaftsregion im Delta.",
+                    "majorEvents": "Schlacht von Mansoura",
+                    "regionType": "Delta",
+                    "associatedDeity": "Wadjet (Kobragöttin des Deltas)",
+                    "nileRelation": "Im Nildelta gelegen, durch seine Arme und Überschwemmungen fruchtbar",
+                    "economicBase": "Landwirtschaft (Reis, Weizen, Baumwolle), Bewässerungssysteme",
+                    "educationalReferences": "Regionale Agrarstudien, Bewässerung im Delta",
+                    "symbol": "Nilarme und grüne Felder",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Ludwig IX.",
+                        "Ibrahim Pascha"
+                    ],
+                    "alternateNames": [
+                        "Östliches Nildelta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Damiette",
+                        "Scharqia",
+                        "Gharbia"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_05",
+            "translations": {
+                "en": {
+                    "name": "Red Sea",
+                    "capital": "Hurghada",
+                    "type": "Coastal",
+                    "importance": "Tourism",
+                    "historicalLink": "Modern",
+                    "keySites": "Coral Reefs",
+                    "artifactRange": "Natural",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Coastal tourism hub.",
+                    "majorEvents": "Modern growth",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Hathor (patron of desert and mining regions)",
+                    "nileRelation": "Not directly on the Nile; connected through desert trade routes linking Nile Valley to the Red Sea",
+                    "economicBase": "Tourism, fishing, mining (gold and minerals in ancient times)",
+                    "educationalReferences": "Marine biology studies, Red Sea ecology research",
+                    "symbol": "Coral reefs and clear blue waters",
+                    "regionClassification": "Eastern Desert",
+                    "famousFigures": [
+                        "Ancient Egyptian miners",
+                        "Modern explorers"
+                    ],
+                    "alternateNames": [
+                        "Eastern Desert Coast",
+                        "Red Sea Coast"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Upper Egypt",
+                        "Nile Valley",
+                        "Sinai Peninsula"
+                    ]
+                },
+                "ar": {
+                    "name": "البحر الأحمر",
+                    "capital": "الغردقة",
+                    "type": "ساحلية",
+                    "importance": "السياحة",
+                    "historicalLink": "حديثة",
+                    "keySites": "الشعاب المرجانية",
+                    "artifactRange": "طبيعي",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "مركز سياحي ساحلي.",
+                    "majorEvents": "النمو الحديث",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "حتحور (حامية الصحراء ومناطق التعدين)",
+                    "nileRelation": "لا تقع مباشرة على النيل لكنها مرتبطة به عبر طرق التجارة الصحراوية",
+                    "economicBase": "السياحة، الصيد، التعدين (ذهب ومعادن قديمًا)",
+                    "educationalReferences": "دراسات الأحياء البحرية، أبحاث بيئة البحر الأحمر",
+                    "symbol": "الشعاب المرجانية والمياه الصافية",
+                    "regionClassification": "الصحراء الشرقية",
+                    "famousFigures": [
+                        "عمال المناجم المصريون القدماء",
+                        "مستكشفون حديثون"
+                    ],
+                    "alternateNames": [
+                        "ساحل البحر الأحمر",
+                        "ساحل الصحراء الشرقية"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "صعيد مصر",
+                        "وادي النيل",
+                        "شبه جزيرة سيناء"
+                    ]
+                },
+                "de": {
+                    "name": "Rotes Meer",
+                    "capital": "Hurghada",
+                    "type": "Küste",
+                    "importance": "Tourismus",
+                    "historicalLink": "Modern",
+                    "keySites": "Korallenriffe",
+                    "artifactRange": "Natürlich",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Küstentourismuszentrum.",
+                    "majorEvents": "Modernes Wachstum",
+                    "regionType": "Küste",
+                    "associatedDeity": "Hathor (Schutzgöttin der Wüste und Bergbaugebiete)",
+                    "nileRelation": "Nicht direkt am Nil, aber über Wüstenhandelsrouten verbunden",
+                    "economicBase": "Tourismus, Fischerei, Bergbau (Gold und Mineralien in der Antike)",
+                    "educationalReferences": "Meeresbiologie, Forschung zur Ökologie des Roten Meeres",
+                    "symbol": "Korallenriffe und klares Wasser",
+                    "regionClassification": "Östliche Wüste",
+                    "famousFigures": [
+                        "Altägyptische Bergarbeiter",
+                        "Moderne Entdecker"
+                    ],
+                    "alternateNames": [
+                        "Rotes-Meer-Küste",
+                        "Ostwüstenküste"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Oberägypten",
+                        "Niltal",
+                        "Sinai-Halbinsel"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_06",
+            "translations": {
+                "en": {
+                    "name": "Beheira",
+                    "capital": "Damanhur",
+                    "type": "Agricultural",
+                    "importance": "Delta",
+                    "historicalLink": "Rosetta region",
+                    "keySites": "Archaeological Sites",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Delta farming and Rosetta region.",
+                    "majorEvents": "Rosetta Stone discovery",
+                    "regionType": "Delta",
+                    "associatedDeity": "Horus (linked to Behdet in the Delta)",
+                    "nileRelation": "Located in the western Nile Delta, enriched by its branches",
+                    "economicBase": "Agriculture (grains, cotton), river trade",
+                    "educationalReferences": "Rosetta Stone studies, Delta archaeology",
+                    "symbol": "Rosetta branch of the Nile",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Jean-François Champollion"
+                    ],
+                    "alternateNames": [
+                        "Western Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Alexandria",
+                        "Kafr El Sheikh",
+                        "Gharbia"
+                    ]
+                },
+                "ar": {
+                    "name": "البحيرة",
+                    "capital": "دمنهور",
+                    "type": "زراعية",
+                    "importance": "الدلتا",
+                    "historicalLink": "منطقة رشيد",
+                    "keySites": "المواقع الأثرية",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "زراعة الدلتا ومنطقة رشيد.",
+                    "majorEvents": "اكتشاف حجر رشيد",
+                    "regionType": "الدلتا",
+                    "associatedDeity": "حورس (مرتبط بمنطقة بهدت في الدلتا)",
+                    "nileRelation": "تقع في غرب دلتا النيل وتغذيها فروعه",
+                    "economicBase": "الزراعة (الحبوب، القطن) والتجارة النهرية",
+                    "educationalReferences": "دراسات حجر رشيد، آثار الدلتا",
+                    "symbol": "فرع رشيد من النيل",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "جان فرانسوا شامبليون"
+                    ],
+                    "alternateNames": [
+                        "غرب الدلتا"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الإسكندرية",
+                        "كفر الشيخ",
+                        "الغربية"
+                    ]
+                },
+                "de": {
+                    "name": "Beheira",
+                    "capital": "Damanhur",
+                    "type": "Landwirtschaftlich",
+                    "importance": "Delta",
+                    "historicalLink": "Rosetta-Region",
+                    "keySites": "Archäologische Stätten",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Deltalandwirtschaft und Rosetta-Region.",
+                    "majorEvents": "Entdeckung des Steins von Rosette",
+                    "regionType": "Delta",
+                    "associatedDeity": "Horus",
+                    "nileRelation": "Im westlichen Nildelta gelegen",
+                    "economicBase": "Landwirtschaft und Handel",
+                    "educationalReferences": "Forschung zum Stein von Rosette",
+                    "symbol": "Rosetta-Nilarm",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Jean-François Champollion"
+                    ],
+                    "alternateNames": [
+                        "Westliches Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Alexandria",
+                        "Kafr El-Scheich",
+                        "Gharbia"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_07",
+            "translations": {
+                "en": {
+                    "name": "Fayoum",
+                    "capital": "Fayoum",
+                    "type": "Oasis",
+                    "importance": "Agriculture",
+                    "historicalLink": "Ancient irrigation",
+                    "keySites": "Lake Qarun",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Regional historical center",
+                    "period": "Middle Kingdom",
+                    "shortHistory": "Ancient irrigation hub.",
+                    "majorEvents": "Faiyum development projects",
+                    "regionType": "Oasis",
+                    "associatedDeity": "Sobek (crocodile god)",
+                    "nileRelation": "Connected to the Nile via Bahr Yussef canal",
+                    "economicBase": "Agriculture, fishing, irrigation systems",
+                    "educationalReferences": "Fayoum papyri, irrigation studies",
+                    "symbol": "Lake Qarun and crocodile imagery",
+                    "regionClassification": "Middle Egypt",
+                    "famousFigures": [
+                        "Amenemhat III"
+                    ],
+                    "alternateNames": [
+                        "Shedet",
+                        "Crocodilopolis"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Beni Suef",
+                        "Nile Valley"
+                    ]
+                },
+                "ar": {
+                    "name": "الفيوم",
+                    "capital": "الفيوم",
+                    "type": "واحة",
+                    "importance": "الزراعة",
+                    "historicalLink": "الري القديم",
+                    "keySites": "بحيرة قارون",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "مركز إقليمي تاريخي",
+                    "period": "الدولة الوسطى",
+                    "shortHistory": "مركز ري قديم.",
+                    "majorEvents": "مشاريع تطوير الفيوم",
+                    "regionType": "واحة",
+                    "associatedDeity": "سوبك (إله التمساح)",
+                    "nileRelation": "مرتبطة بالنيل عبر بحر يوسف",
+                    "economicBase": "الزراعة، الصيد، نظم الري",
+                    "educationalReferences": "برديات الفيوم، دراسات الري",
+                    "symbol": "بحيرة قارون والتمساح",
+                    "regionClassification": "مصر الوسطى",
+                    "famousFigures": [
+                        "أمنمحات الثالث"
+                    ],
+                    "alternateNames": [
+                        "شدت",
+                        "كروكوديلوبوليس"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "بني سويف",
+                        "وادي النيل"
+                    ]
+                },
+                "de": {
+                    "name": "Fayoum",
+                    "capital": "Fayoum",
+                    "type": "Oase",
+                    "importance": "Landwirtschaft",
+                    "historicalLink": "Antike Bewässerung",
+                    "keySites": "Qarun-See",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Regionales historisches Zentrum",
+                    "period": "Mittleres Reich",
+                    "shortHistory": "Antikes Bewässerungszentrum.",
+                    "majorEvents": "Faiyum-Projekte",
+                    "regionType": "Oase",
+                    "associatedDeity": "Sobek",
+                    "nileRelation": "Über Bahr Yussef verbunden",
+                    "economicBase": "Landwirtschaft und Fischerei",
+                    "educationalReferences": "Fayoum-Papyri",
+                    "symbol": "Qarun-See",
+                    "regionClassification": "Mittelägypten",
+                    "famousFigures": [
+                        "Amenemhat III"
+                    ],
+                    "alternateNames": [
+                        "Shedet"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Beni Suef"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_08",
+            "translations": {
+                "en": {
+                    "name": "Gharbia",
+                    "capital": "Tanta",
+                    "type": "Agricultural",
+                    "importance": "Delta",
+                    "historicalLink": "Local history",
+                    "keySites": "Mosques",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Central Delta region.",
+                    "majorEvents": "Local events",
+                    "regionType": "Delta",
+                    "associatedDeity": "Wadjet",
+                    "nileRelation": "Central Nile Delta region",
+                    "economicBase": "Agriculture (cotton, grains)",
+                    "educationalReferences": "Delta agriculture studies",
+                    "symbol": "Green farmlands",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Ahmad al-Badawi"
+                    ],
+                    "alternateNames": [
+                        "Central Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Kafr El Sheikh",
+                        "Menofia",
+                        "Dakahlia"
+                    ]
+                },
+                "ar": {
+                    "name": "الغربية",
+                    "capital": "طنطا",
+                    "type": "زراعية",
+                    "importance": "الدلتا",
+                    "historicalLink": "التاريخ المحلي",
+                    "keySites": "المساجد",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة وسط الدلتا.",
+                    "majorEvents": "أحداث محلية",
+                    "regionType": "الدلتا",
+                    "associatedDeity": "واجيت",
+                    "nileRelation": "تقع في وسط دلتا النيل",
+                    "economicBase": "الزراعة (القطن، الحبوب)",
+                    "educationalReferences": "دراسات الزراعة في الدلتا",
+                    "symbol": "الأراضي الزراعية الخضراء",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "أحمد البدوي"
+                    ],
+                    "alternateNames": [
+                        "وسط الدلتا"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "كفر الشيخ",
+                        "المنوفية",
+                        "الدقهلية"
+                    ]
+                },
+                "de": {
+                    "name": "Gharbia",
+                    "capital": "Tanta",
+                    "type": "Landwirtschaftlich",
+                    "importance": "Delta",
+                    "historicalLink": "Lokale Geschichte",
+                    "keySites": "Moscheen",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Zentrale Deltaregion.",
+                    "majorEvents": "Lokale Ereignisse",
+                    "regionType": "Delta",
+                    "associatedDeity": "Wadjet",
+                    "nileRelation": "Zentrales Nildelta",
+                    "economicBase": "Landwirtschaft",
+                    "educationalReferences": "Agrarstudien",
+                    "symbol": "Grüne Felder",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Ahmad al-Badawi"
+                    ],
+                    "alternateNames": [
+                        "Zentrales Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Menofia"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_09",
+            "translations": {
+                "en": {
+                    "name": "Ismailia",
+                    "capital": "Ismailia",
+                    "type": "Canal",
+                    "importance": "Strategic",
+                    "historicalLink": "Suez Canal",
+                    "keySites": "Suez Canal",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Built during Suez Canal construction.",
+                    "majorEvents": "Suez Canal events",
+                    "regionType": "Canal",
+                    "associatedDeity": "None (modern region, but near ancient Tjaru frontier)",
+                    "nileRelation": "Connected indirectly via canal systems",
+                    "economicBase": "Trade, logistics, canal services",
+                    "educationalReferences": "Suez Canal history studies",
+                    "symbol": "Suez Canal waterway",
+                    "regionClassification": "Lower Egypt / Isthmus",
+                    "famousFigures": [
+                        "Ferdinand de Lesseps"
+                    ],
+                    "alternateNames": [
+                        "Canal Zone"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Suez",
+                        "Port Said",
+                        "Sinai"
+                    ]
+                },
+                "ar": {
+                    "name": "الإسماعيلية",
+                    "capital": "الإسماعيلية",
+                    "type": "قناة",
+                    "importance": "استراتيجية",
+                    "historicalLink": "قناة السويس",
+                    "keySites": "قناة السويس",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "بُنيت أثناء إنشاء قناة السويس.",
+                    "majorEvents": "أحداث قناة السويس",
+                    "regionType": "قناة",
+                    "associatedDeity": "لا يوجد (منطقة حديثة)",
+                    "nileRelation": "مرتبطة بشكل غير مباشر بالنيل عبر القنوات",
+                    "economicBase": "التجارة والخدمات اللوجستية",
+                    "educationalReferences": "دراسات قناة السويس",
+                    "symbol": "مجرى قناة السويس",
+                    "regionClassification": "مصر السفلى / برزخ",
+                    "famousFigures": [
+                        "فرديناند دي لسبس"
+                    ],
+                    "alternateNames": [
+                        "منطقة القناة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "السويس",
+                        "بورسعيد",
+                        "سيناء"
+                    ]
+                },
+                "de": {
+                    "name": "Ismailia",
+                    "capital": "Ismailia",
+                    "type": "Kanal",
+                    "importance": "Strategisch",
+                    "historicalLink": "Suezkanal",
+                    "keySites": "Suezkanal",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Beim Bau des Suezkanals entstanden.",
+                    "majorEvents": "Suezkanalereignisse",
+                    "regionType": "Kanal",
+                    "associatedDeity": "Keine",
+                    "nileRelation": "Indirekt verbunden",
+                    "economicBase": "Handel und Logistik",
+                    "educationalReferences": "Suezkanal-Studien",
+                    "symbol": "Kanal",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Ferdinand de Lesseps"
+                    ],
+                    "alternateNames": [
+                        "Kanalzone"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Suez"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_10",
+            "translations": {
+                "en": {
+                    "name": "Menofia",
+                    "capital": "Shibin El Kom",
+                    "type": "Agricultural",
+                    "importance": "Delta",
+                    "historicalLink": "Rural",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Delta farming area.",
+                    "majorEvents": "None major",
+                    "regionType": "Delta",
+                    "associatedDeity": "Wadjet",
+                    "nileRelation": "Located between Nile branches in the Delta",
+                    "economicBase": "Agriculture (cotton, wheat)",
+                    "educationalReferences": "Delta rural studies",
+                    "symbol": "Farmland",
+                    "regionClassification": "Lower Egypt",
+                    "famousFigures": [
+                        "Anwar Sadat"
+                    ],
+                    "alternateNames": [
+                        "Central Delta rural"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Gharbia",
+                        "Qalyubia"
+                    ]
+                },
+                "ar": {
+                    "name": "المنوفية",
+                    "capital": "شبين الكوم",
+                    "type": "زراعية",
+                    "importance": "الدلتا",
+                    "historicalLink": "ريفية",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة زراعية في الدلتا.",
+                    "majorEvents": "لا أحداث رئيسية",
+                    "regionType": "الدلتا",
+                    "associatedDeity": "واجيت",
+                    "nileRelation": "تقع بين فروع النيل في الدلتا",
+                    "economicBase": "الزراعة (القطن، القمح)",
+                    "educationalReferences": "دراسات الريف في الدلتا",
+                    "symbol": "الأراضي الزراعية",
+                    "regionClassification": "مصر السفلى",
+                    "famousFigures": [
+                        "أنور السادات"
+                    ],
+                    "alternateNames": [
+                        "وسط الدلتا الريفي"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الغربية",
+                        "القليوبية"
+                    ]
+                },
+                "de": {
+                    "name": "Menofia",
+                    "capital": "Shibin El Kom",
+                    "type": "Landwirtschaftlich",
+                    "importance": "Delta",
+                    "historicalLink": "Ländlich",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Landwirtschaftsgebiet im Delta.",
+                    "majorEvents": "Keine großen Ereignisse",
+                    "regionType": "Delta",
+                    "associatedDeity": "Wadjet",
+                    "nileRelation": "Zwischen Nilarmen",
+                    "economicBase": "Landwirtschaft",
+                    "educationalReferences": "Ländliche Studien",
+                    "symbol": "Ackerland",
+                    "regionClassification": "Niederägypten",
+                    "famousFigures": [
+                        "Anwar as-Sadat"
+                    ],
+                    "alternateNames": [
+                        "Zentrales Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Gharbia"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_11",
+            "translations": {
+                "en": {
+                    "name": "Minya",
+                    "capital": "Minya",
+                    "type": "Historic",
+                    "importance": "Cultural",
+                    "historicalLink": "Amarna",
+                    "keySites": "Rock-cut Tombs",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Regional historical",
+                    "period": "Amarna period",
+                    "shortHistory": "Linked to Akhenaten and Amarna revolution.",
+                    "majorEvents": "Amarna revolution",
+                    "regionType": "Nile Valley",
+                    "associatedDeity": "Isis",
+                    "nileRelation": "Linked to Nile and annual floods",
+                    "economicBase": "Agriculture, sugarcane, grains",
+                    "educationalReferences": "Egyptian history books, Amarna documents",
+                    "symbol": "Horus eye or falcon symbol",
+                    "regionClassification": "Historic/Cultural",
+                    "famousFigures": [
+                        "Akhenaten",
+                        "Tutankhamun"
+                    ],
+                    "alternateNames": [
+                        "Upper Minya"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Amarna",
+                        "El-Amarna"
+                    ]
+                },
+                "ar": {
+                    "name": "المنيا",
+                    "capital": "المنيا",
+                    "type": "تاريخية",
+                    "importance": "ثقافية",
+                    "historicalLink": "أمارنة",
+                    "keySites": "المقابر المحفورة في الصخر",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "إقليمي تاريخي",
+                    "period": "عصر أمارنة",
+                    "shortHistory": "مرتبطة بأخناتون وثورة أمارنة.",
+                    "majorEvents": "ثورة أمارنة",
+                    "regionType": "وادي النيل",
+                    "associatedDeity": "إيزيس",
+                    "nileRelation": "مرتبطة بنهر النيل والفيضان السنوي",
+                    "economicBase": "زراعة وقصب وسكر وحبوب",
+                    "educationalReferences": "كتب التاريخ المصري، وثائق أمارنة",
+                    "symbol": "رمز الصقر أو عين حورس",
+                    "regionClassification": "تاريخية/ثقافية",
+                    "famousFigures": [
+                        "أخناتون",
+                        "توت عنخ آمون"
+                    ],
+                    "alternateNames": [
+                        "مينيا العليا"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "أمارنة",
+                        "العمارنة"
+                    ]
+                },
+                "de": {
+                    "name": "Minya",
+                    "capital": "Minya",
+                    "type": "Historisch",
+                    "importance": "Kulturell",
+                    "historicalLink": "Amarna",
+                    "keySites": "Felsgräber",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Regionales historisches Zentrum",
+                    "period": "Amarna-Periode",
+                    "shortHistory": "Mit Akhenaten und der Amarna-Revolution verbunden.",
+                    "majorEvents": "Amarna-Revolution",
+                    "regionType": "Niltal",
+                    "associatedDeity": "Isis",
+                    "nileRelation": "Mit Nil und jährlichen Überschwemmungen verbunden",
+                    "economicBase": "Landwirtschaft, Zuckerrohr, Getreide",
+                    "educationalReferences": "Ägyptische Geschichtsbücher, Amarna-Dokumente",
+                    "symbol": "Horusauge oder Falkensymbol",
+                    "regionClassification": "Historisch/Kulturell",
+                    "famousFigures": [
+                        "Akhenaten",
+                        "Tutanchamun"
+                    ],
+                    "alternateNames": [
+                        "Ober-Minya"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Amarna",
+                        "El-Amarna"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_12",
+            "translations": {
+                "en": {
+                    "name": "Qalyubia",
+                    "capital": "Benha",
+                    "type": "Industrial",
+                    "importance": "Near Cairo",
+                    "historicalLink": "Modern",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Near Cairo industrial region.",
+                    "majorEvents": "Modern growth",
+                    "regionType": "Delta",
+                    "associatedDeity": "Hathor",
+                    "nileRelation": "Near Nile Delta",
+                    "economicBase": "Industry and agriculture near Cairo",
+                    "educationalReferences": "Geography and modern industry books",
+                    "symbol": "Factory towers or historical fort",
+                    "regionClassification": "Industrial/Urban",
+                    "famousFigures": [
+                        "Famous industrial and commercial figures"
+                    ],
+                    "alternateNames": [
+                        "Old Qalyubia"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Benha",
+                        "Shubra El Kheima"
+                    ]
+                },
+                "ar": {
+                    "name": "القليوبية",
+                    "capital": "بنها",
+                    "type": "صناعية",
+                    "importance": "قريبة من القاهرة",
+                    "historicalLink": "حديثة",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة صناعية قرب القاهرة.",
+                    "majorEvents": "النمو الحديث",
+                    "regionType": "الدلتا",
+                    "associatedDeity": "حتحور",
+                    "nileRelation": "قريبة من دلتا النيل",
+                    "economicBase": "صناعة وزراعة قرب القاهرة",
+                    "educationalReferences": "كتب الجغرافيا والصناعة الحديثة",
+                    "symbol": "أبراج المصانع أو القلعة التاريخية",
+                    "regionClassification": "صناعية/حضرية",
+                    "famousFigures": [
+                        "أشهر رجال الصناعة والتجارة الحديثة"
+                    ],
+                    "alternateNames": [
+                        "القليوبية القديمة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "بنها",
+                        "شبرا الخيمة"
+                    ]
+                },
+                "de": {
+                    "name": "Qalyubia",
+                    "capital": "Benha",
+                    "type": "Industriell",
+                    "importance": "Nahe Kairo",
+                    "historicalLink": "Modern",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Industrieregion nahe Kairo.",
+                    "majorEvents": "Modernes Wachstum",
+                    "regionType": "Delta",
+                    "associatedDeity": "Hathor",
+                    "nileRelation": "Nahe dem Nildelta",
+                    "economicBase": "Industrie und Landwirtschaft nahe Kairo",
+                    "educationalReferences": "Bücher über Geografie und moderne Industrie",
+                    "symbol": "Fabrikantürme oder historische Festung",
+                    "regionClassification": "Industriell/Städtisch",
+                    "famousFigures": [
+                        "Berühmte Industrie- und Handelspersönlichkeiten"
+                    ],
+                    "alternateNames": [
+                        "Altes Qalyubia"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Benha",
+                        "Shubra El Kheima"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_13",
+            "translations": {
+                "en": {
+                    "name": "New Valley",
+                    "capital": "Kharga",
+                    "type": "Desert",
+                    "importance": "Oasis",
+                    "historicalLink": "Ancient routes",
+                    "keySites": "Temples",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Largest governorate, desert oasis region.",
+                    "majorEvents": "Desert expeditions",
+                    "regionType": "Desert",
+                    "associatedDeity": "Sobek",
+                    "nileRelation": "Connected via small desert canals",
+                    "economicBase": "Palm and date cultivation, oasis tourism",
+                    "educationalReferences": "Desert geography books, oasis documents",
+                    "symbol": "Palm oasis, Sobek crocodile",
+                    "regionClassification": "Desert/Oasis",
+                    "famousFigures": [
+                        "Explorers and travelers"
+                    ],
+                    "alternateNames": [
+                        "New Valley"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Kharga",
+                        "Dakhla",
+                        "Farafra"
+                    ]
+                },
+                "ar": {
+                    "name": "الوادي الجديد",
+                    "capital": "الخارجة",
+                    "type": "صحراوية",
+                    "importance": "واحة",
+                    "historicalLink": "طرق قديمة",
+                    "keySites": "المعابد",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "أكبر محافظة، منطقة واحات صحراوية.",
+                    "majorEvents": "الرحلات الاستكشافية في الصحراء",
+                    "regionType": "صحراء",
+                    "associatedDeity": "سوبك",
+                    "nileRelation": "وحدات واحات مرتبطة بقنوات نيلية صغيرة",
+                    "economicBase": "زراعة النخيل والتمور، سياحة الواحات",
+                    "educationalReferences": "كتب الجغرافيا الصحراوية، وثائق الواحات",
+                    "symbol": "واحة نخيل، تمساح سوبك",
+                    "regionClassification": "صحراوية/واحة",
+                    "famousFigures": [
+                        "رحالة ومستكشفون"
+                    ],
+                    "alternateNames": [
+                        "الوادي الجديد"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الخارجة",
+                        "الداخلة",
+                        "الفرافرة"
+                    ]
+                },
+                "de": {
+                    "name": "Neues Tal",
+                    "capital": "Kharga",
+                    "type": "Wüste",
+                    "importance": "Oase",
+                    "historicalLink": "Antike Routen",
+                    "keySites": "Tempel",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Größtes Gouvernement, Wüstenoasenregion.",
+                    "majorEvents": "Wüstenexpeditionen",
+                    "regionType": "Wüste",
+                    "associatedDeity": "Sobek",
+                    "nileRelation": "Verbunden über kleine Wüstenkanäle",
+                    "economicBase": "Palm- und Dattelanbau, Oasen-Tourismus",
+                    "educationalReferences": "Bücher über Wüstengeschichte und Oasen",
+                    "symbol": "Palmenoase, Sobek-Krokodil",
+                    "regionClassification": "Wüste/Oase",
+                    "famousFigures": [
+                        "Entdecker und Reisende"
+                    ],
+                    "alternateNames": [
+                        "Neues Tal"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Kharga",
+                        "Dakhla",
+                        "Farafra"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_14",
+            "translations": {
+                "en": {
+                    "name": "Suez",
+                    "capital": "Suez",
+                    "type": "Strategic",
+                    "importance": "Canal",
+                    "historicalLink": "Modern wars",
+                    "keySites": "Suez Canal",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Strategic",
+                    "period": "Modern",
+                    "shortHistory": "Canal endpoint and trade city.",
+                    "majorEvents": "Suez Crisis",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Ra",
+                    "nileRelation": "Canal and Red Sea connection",
+                    "economicBase": "Maritime trade and navigation",
+                    "educationalReferences": "Modern history books, Suez Canal documents",
+                    "symbol": "Suez Canal, trade ship",
+                    "regionClassification": "Strategic/Commercial",
+                    "famousFigures": [
+                        "Anwar Sadat",
+                        "Said Pasha of Suez"
+                    ],
+                    "alternateNames": [
+                        "Suez City"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Red Sea",
+                        "Suez Canal"
+                    ]
+                },
+                "ar": {
+                    "name": "السويس",
+                    "capital": "السويس",
+                    "type": "استراتيجية",
+                    "importance": "القناة",
+                    "historicalLink": "الحروب الحديثة",
+                    "keySites": "قناة السويس",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "استراتيجية",
+                    "period": "حديث",
+                    "shortHistory": "نهاية القناة ومدينة تجارية.",
+                    "majorEvents": "أزمة السويس",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "رع",
+                    "nileRelation": "مضيق قناة السويس، مياه البحر الأحمر والمتوسط",
+                    "economicBase": "تجارة بحرية وصناعة النقل والملاحة",
+                    "educationalReferences": "كتب التاريخ الحديث، وثائق قناة السويس",
+                    "symbol": "قناة السويس، سفينة تجارية",
+                    "regionClassification": "استراتيجية/تجارية",
+                    "famousFigures": [
+                        "أنور السادات",
+                        "سعيد باشا السويس"
+                    ],
+                    "alternateNames": [
+                        "مدينة السويس"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "البحر الأحمر",
+                        "قناة السويس"
+                    ]
+                },
+                "de": {
+                    "name": "Suez",
+                    "capital": "Suez",
+                    "type": "Strategisch",
+                    "importance": "Kanal",
+                    "historicalLink": "Moderne Kriege",
+                    "keySites": "Suezkanal",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Strategisch",
+                    "period": "Modern",
+                    "shortHistory": "Kanalendpunkt und Handelsstadt.",
+                    "majorEvents": "Suez-Krise",
+                    "regionType": "Küste",
+                    "associatedDeity": "Ra",
+                    "nileRelation": "Kanal- und Rotes-Meer-Verbindung",
+                    "economicBase": "Maritimer Handel und Navigation",
+                    "educationalReferences": "Bücher über moderne Geschichte, Suezkanaldokumente",
+                    "symbol": "Suezkanal, Handelsschiff",
+                    "regionClassification": "Strategisch/Kommerziell",
+                    "famousFigures": [
+                        "Anwar Sadat",
+                        "Said Pascha von Suez"
+                    ],
+                    "alternateNames": [
+                        "Suez-Stadt"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Rotes Meer",
+                        "Suezkanal"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_15",
+            "translations": {
+                "en": {
+                    "name": "Aswan",
+                    "capital": "Aswan",
+                    "type": "Historic",
+                    "importance": "Southern hub",
+                    "historicalLink": "Nubia",
+                    "keySites": "Abu Simbel",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Regional center",
+                    "period": "Ancient",
+                    "shortHistory": "Nubian trade and southern gateway.",
+                    "majorEvents": "Nubian interactions",
+                    "regionType": "Nile",
+                    "associatedDeity": "Thoth",
+                    "nileRelation": "On the Nile at the First Cataract",
+                    "economicBase": "Nile agriculture, gold and Nubian trade",
+                    "educationalReferences": "Nubian and Ancient Egyptian history books",
+                    "symbol": "Abu Simbel statue, Nile crocodile",
+                    "regionClassification": "Historic/Nile",
+                    "famousFigures": [
+                        "Ramses II",
+                        "Cleopatra VII"
+                    ],
+                    "alternateNames": [
+                        "Old Aswan"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Nubia",
+                        "Abu Simbel",
+                        "Philae"
+                    ]
+                },
+                "ar": {
+                    "name": "أسوان",
+                    "capital": "أسوان",
+                    "type": "تاريخية",
+                    "importance": "مركز جنوبي",
+                    "historicalLink": "النوبة",
+                    "keySites": "أبو سمبل",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "مركز إقليمي",
+                    "period": "قديم",
+                    "shortHistory": "تجارة نوبية وبوابة جنوبية.",
+                    "majorEvents": "التفاعلات النوبية",
+                    "regionType": "نيل",
+                    "associatedDeity": "تحوت",
+                    "nileRelation": "على النيل عند الشلال الأول",
+                    "economicBase": "زراعة النيل، تجارة الذهب والنوبة",
+                    "educationalReferences": "كتب التاريخ النوبي والمصري القديم",
+                    "symbol": "تمثال أبو سمبل، تمساح نيل",
+                    "regionClassification": "تاريخية/نيلية",
+                    "famousFigures": [
+                        "رمسيس الثاني",
+                        "كليوباترا السابعة"
+                    ],
+                    "alternateNames": [
+                        "أسوان القديمة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "نوبة",
+                        "أبو سمبل",
+                        "فيلة"
+                    ]
+                },
+                "de": {
+                    "name": "Assuan",
+                    "capital": "Assuan",
+                    "type": "Historisch",
+                    "importance": "Südliches Zentrum",
+                    "historicalLink": "Nubien",
+                    "keySites": "Abu Simbel",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Regionales Zentrum",
+                    "period": "Antik",
+                    "shortHistory": "Nubischer Handel und südliches Eingangstor.",
+                    "majorEvents": "Nubische Interaktionen",
+                    "regionType": "Nil",
+                    "associatedDeity": "Thoth",
+                    "nileRelation": "Am Nil beim ersten Katarakt",
+                    "economicBase": "Nil-Landwirtschaft, Gold- und Nubienhandel",
+                    "educationalReferences": "Bücher zur nubischen und altägyptischen Geschichte",
+                    "symbol": "Abu-Simbel-Statue, Nilkrokodil",
+                    "regionClassification": "Historisch/Nil",
+                    "famousFigures": [
+                        "Ramses II",
+                        "Kleopatra VII"
+                    ],
+                    "alternateNames": [
+                        "Altes Assuan"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Nubien",
+                        "Abu Simbel",
+                        "Philae"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_16",
+            "translations": {
+                "en": {
+                    "name": "Assiut",
+                    "capital": "Assiut",
+                    "type": "Regional",
+                    "importance": "Upper Egypt",
+                    "historicalLink": "Ancient",
+                    "keySites": "Rock-cut Tombs",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Regional center",
+                    "period": "Ancient",
+                    "shortHistory": "Key Upper Egypt administrative hub.",
+                    "majorEvents": "Local conflicts",
+                    "regionType": "Nile",
+                    "associatedDeity": "Osiris",
+                    "nileRelation": "On the Nile, Upper Egypt",
+                    "economicBase": "Agriculture and local trade",
+                    "educationalReferences": "Upper Egypt history texts",
+                    "symbol": "Rock tombs and Nile imagery",
+                    "regionClassification": "Historic/Nile",
+                    "famousFigures": [
+                        "Local governors and nobles"
+                    ],
+                    "alternateNames": [
+                        "Ancient Assiut"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Manfalut",
+                        "Dairut"
+                    ]
+                },
+                "ar": {
+                    "name": "أسيوط",
+                    "capital": "أسيوط",
+                    "type": "إقليمية",
+                    "importance": "صعيد مصر",
+                    "historicalLink": "قديمة",
+                    "keySites": "المقابر المحفورة في الصخر",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "مركز إقليمي",
+                    "period": "قديم",
+                    "shortHistory": "مركز إداري رئيسي في صعيد مصر.",
+                    "majorEvents": "نزاعات محلية",
+                    "regionType": "نيل",
+                    "associatedDeity": "أوزوريس",
+                    "nileRelation": "على النيل في صعيد مصر",
+                    "economicBase": "زراعة وتجارة محلية",
+                    "educationalReferences": "كتب تاريخ صعيد مصر",
+                    "symbol": "مقابر صخرية وصور للنيل",
+                    "regionClassification": "تاريخية/نيلية",
+                    "famousFigures": [
+                        "الحكام المحليون والنبلاء"
+                    ],
+                    "alternateNames": [
+                        "أسيوط القديمة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "منفلوط",
+                        "ديروط"
+                    ]
+                },
+                "de": {
+                    "name": "Assiut",
+                    "capital": "Assiut",
+                    "type": "Regional",
+                    "importance": "Oberägypten",
+                    "historicalLink": "Antik",
+                    "keySites": "Felsgräber",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Regionales Zentrum",
+                    "period": "Antik",
+                    "shortHistory": "Wichtiges Verwaltungszentrum in Oberägypten.",
+                    "majorEvents": "Lokale Konflikte",
+                    "regionType": "Nil",
+                    "associatedDeity": "Osiris",
+                    "nileRelation": "Am Nil in Oberägypten",
+                    "economicBase": "Landwirtschaft und lokaler Handel",
+                    "educationalReferences": "Bücher zur Geschichte Oberägyptens",
+                    "symbol": "Felsengräber und Nil-Symbolik",
+                    "regionClassification": "Historisch/Nil",
+                    "famousFigures": [
+                        "Lokale Gouverneure und Adlige"
+                    ],
+                    "alternateNames": [
+                        "Altes Assiut"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Manfalut",
+                        "Dairut"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_17",
+            "translations": {
+                "en": {
+                    "name": "Beni Suef",
+                    "capital": "Beni Suef",
+                    "type": "Mixed",
+                    "importance": "Agriculture",
+                    "historicalLink": "Nile region",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Mixed economy region on the Nile.",
+                    "majorEvents": "None major",
+                    "regionType": "Nile",
+                    "associatedDeity": "Min",
+                    "nileRelation": "On the Nile, fertile lands",
+                    "economicBase": "Agriculture and local commerce",
+                    "educationalReferences": "Nile region studies",
+                    "symbol": "Agricultural fields",
+                    "regionClassification": "Agricultural/Regional",
+                    "famousFigures": [
+                        "Local farmers and merchants"
+                    ],
+                    "alternateNames": [
+                        "Old Beni Suef"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Fayoum",
+                        "El Minya"
+                    ]
+                },
+                "ar": {
+                    "name": "بني سويف",
+                    "capital": "بني سويف",
+                    "type": "مختلطة",
+                    "importance": "الزراعة",
+                    "historicalLink": "منطقة النيل",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة اقتصاد مختلط على النيل.",
+                    "majorEvents": "لا أحداث رئيسية",
+                    "regionType": "نيل",
+                    "associatedDeity": "مين",
+                    "nileRelation": "على النيل، أراضٍ خصبة",
+                    "economicBase": "زراعة وتجارة محلية",
+                    "educationalReferences": "دراسات منطقة النيل",
+                    "symbol": "حقول زراعية",
+                    "regionClassification": "زراعية/إقليمية",
+                    "famousFigures": [
+                        "المزارعون والتجار المحليون"
+                    ],
+                    "alternateNames": [
+                        "بني سويف القديمة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الفيوم",
+                        "المنيا"
+                    ]
+                },
+                "de": {
+                    "name": "Beni Suef",
+                    "capital": "Beni Suef",
+                    "type": "Gemischt",
+                    "importance": "Landwirtschaft",
+                    "historicalLink": "Nil-Region",
+                    "keySites": "—",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Gemischte Wirtschaftsregion am Nil.",
+                    "majorEvents": "Keine größeren Ereignisse",
+                    "regionType": "Nil",
+                    "associatedDeity": "Min",
+                    "nileRelation": "Am Nil, fruchtbares Land",
+                    "economicBase": "Landwirtschaft und lokaler Handel",
+                    "educationalReferences": "Studien der Nil-Region",
+                    "symbol": "Agrarflächen",
+                    "regionClassification": "Landwirtschaftlich/Regional",
+                    "famousFigures": [
+                        "Lokale Bauern und Händler"
+                    ],
+                    "alternateNames": [
+                        "Altes Beni Suef"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Fayoum",
+                        "El Minya"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_18",
+            "translations": {
+                "en": {
+                    "name": "Port Said",
+                    "capital": "Port Said",
+                    "type": "Coastal",
+                    "importance": "Port",
+                    "historicalLink": "Suez Canal",
+                    "keySites": "Port",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Canal entrance port city.",
+                    "majorEvents": "Suez Canal events",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Horus",
+                    "nileRelation": "Near Suez Canal entrance",
+                    "economicBase": "Maritime trade and shipping",
+                    "educationalReferences": "Port and canal studies",
+                    "symbol": "Harbor crane or ship",
+                    "regionClassification": "Coastal/Port",
+                    "famousFigures": [
+                        "Canal engineers and governors"
+                    ],
+                    "alternateNames": [
+                        "Port Said City"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Suez",
+                        "Mediterranean"
+                    ]
+                },
+                "ar": {
+                    "name": "بورسعيد",
+                    "capital": "بورسعيد",
+                    "type": "ساحلية",
+                    "importance": "ميناء",
+                    "historicalLink": "قناة السويس",
+                    "keySites": "الميناء",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "مدينة ميناء عند مدخل القناة.",
+                    "majorEvents": "أحداث قناة السويس",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "حورس",
+                    "nileRelation": "قريبة من مدخل قناة السويس",
+                    "economicBase": "التجارة البحرية والشحن",
+                    "educationalReferences": "دراسات الموانئ والقناة",
+                    "symbol": "رافعة ميناء أو سفينة",
+                    "regionClassification": "ساحلية/ميناء",
+                    "famousFigures": [
+                        "مهندسو القناة والحكام"
+                    ],
+                    "alternateNames": [
+                        "مدينة بورسعيد"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "السويس",
+                        "البحر المتوسط"
+                    ]
+                },
+                "de": {
+                    "name": "Port Said",
+                    "capital": "Port Said",
+                    "type": "Küste",
+                    "importance": "Hafen",
+                    "historicalLink": "Suezkanal",
+                    "keySites": "Hafen",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Hafenstadt am Kanaleingang.",
+                    "majorEvents": "Suezkanalereignisse",
+                    "regionType": "Küste",
+                    "associatedDeity": "Horus",
+                    "nileRelation": "In der Nähe des Suezkanaleingangs",
+                    "economicBase": "Maritimer Handel und Schifffahrt",
+                    "educationalReferences": "Studien über Hafen und Kanal",
+                    "symbol": "Hafenkran oder Schiff",
+                    "regionClassification": "Küsten/Hafen",
+                    "famousFigures": [
+                        "Kanalingenieure und Gouverneure"
+                    ],
+                    "alternateNames": [
+                        "Port Said Stadt"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Suez",
+                        "Mittelmeer"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_19",
+            "translations": {
+                "en": {
+                    "name": "Damietta",
+                    "capital": "Damietta",
+                    "type": "Coastal",
+                    "importance": "Trade",
+                    "historicalLink": "Medieval",
+                    "keySites": "Mosques",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Historical city",
+                    "period": "Medieval",
+                    "shortHistory": "Important medieval trade port.",
+                    "majorEvents": "Crusades",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Neith",
+                    "nileRelation": "Damietta branch of the Nile",
+                    "economicBase": "Trade and fishing",
+                    "educationalReferences": "Medieval trade studies",
+                    "symbol": "Port and lighthouse icons",
+                    "regionClassification": "Coastal/Delta",
+                    "famousFigures": [
+                        "Medieval traders"
+                    ],
+                    "alternateNames": [
+                        "Dumyat"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Delta",
+                        "Rosetta"
+                    ]
+                },
+                "ar": {
+                    "name": "دمياط",
+                    "capital": "دمياط",
+                    "type": "ساحلية",
+                    "importance": "التجارة",
+                    "historicalLink": "العصور الوسطى",
+                    "keySites": "المساجد",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "مدينة تاريخية",
+                    "period": "العصور الوسطى",
+                    "shortHistory": "ميناء تجاري مهم في العصور الوسطى.",
+                    "majorEvents": "الحروب الصليبية",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "نِيث",
+                    "nileRelation": "فرع دمياط للنيل",
+                    "economicBase": "التجارة والصيد",
+                    "educationalReferences": "دراسات التجارة في العصور الوسطى",
+                    "symbol": "رموز الميناء والمنارة",
+                    "regionClassification": "ساحلية/دلتا",
+                    "famousFigures": [
+                        "تجار العصور الوسطى"
+                    ],
+                    "alternateNames": [
+                        "دُمياط"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الدلتا",
+                        "رشيد"
+                    ]
+                },
+                "de": {
+                    "name": "Damietta",
+                    "capital": "Damietta",
+                    "type": "Küste",
+                    "importance": "Handel",
+                    "historicalLink": "Mittelalter",
+                    "keySites": "Moscheen",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Historische Stadt",
+                    "period": "Mittelalter",
+                    "shortHistory": "Wichtiger mittelalterlicher Handelshafen.",
+                    "majorEvents": "Kreuzzüge",
+                    "regionType": "Küste",
+                    "associatedDeity": "Neith",
+                    "nileRelation": "Damietta-Nilarm",
+                    "economicBase": "Handel und Fischerei",
+                    "educationalReferences": "Studien über mittelalterlichen Handel",
+                    "symbol": "Hafen- und Leuchtturmsymbole",
+                    "regionClassification": "Küste/Delta",
+                    "famousFigures": [
+                        "Mittelalterliche Händler"
+                    ],
+                    "alternateNames": [
+                        "Dumyat"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Delta",
+                        "Rosetta"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_20",
+            "translations": {
+                "en": {
+                    "name": "Sharqia",
+                    "capital": "Zagazig",
+                    "type": "Agricultural",
+                    "importance": "Delta",
+                    "historicalLink": "Bubastis",
+                    "keySites": "Ancient Ruins",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Large Delta agricultural region near Bubastis.",
+                    "majorEvents": "None major",
+                    "regionType": "Delta",
+                    "associatedDeity": "Bastet",
+                    "nileRelation": "Nile Delta",
+                    "economicBase": "Agriculture and trade",
+                    "educationalReferences": "Bubastis and Delta studies",
+                    "symbol": "Cat and temple icons",
+                    "regionClassification": "Agricultural/Delta",
+                    "famousFigures": [
+                        "Local governors"
+                    ],
+                    "alternateNames": [
+                        "Eastern Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Bubastis",
+                        "Zagazig"
+                    ]
+                },
+                "ar": {
+                    "name": "الشرقية",
+                    "capital": "الزقازيق",
+                    "type": "زراعية",
+                    "importance": "الدلتا",
+                    "historicalLink": "بوباستيس",
+                    "keySites": "الأطلال القديمة",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة زراعية كبيرة في الدلتا بالقرب من بوباستيس.",
+                    "majorEvents": "لا أحداث رئيسية",
+                    "regionType": "الدلتا",
+                    "associatedDeity": "باستت",
+                    "nileRelation": "دلتا النيل",
+                    "economicBase": "الزراعة والتجارة",
+                    "educationalReferences": "دراسات بوباستيس والدلتا",
+                    "symbol": "رموز القط والمعابد",
+                    "regionClassification": "زراعية/دلتا",
+                    "famousFigures": [
+                        "الحكام المحليون"
+                    ],
+                    "alternateNames": [
+                        "دلتا الشرقية"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "بوباستيس",
+                        "الزقازيق"
+                    ]
+                },
+                "de": {
+                    "name": "Sharqia",
+                    "capital": "Zagazig",
+                    "type": "Landwirtschaftlich",
+                    "importance": "Delta",
+                    "historicalLink": "Bubastis",
+                    "keySites": "Antike Ruinen",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Große landwirtschaftliche Deltaregion nahe Bubastis.",
+                    "majorEvents": "Keine größeren Ereignisse",
+                    "regionType": "Delta",
+                    "associatedDeity": "Bastet",
+                    "nileRelation": "Nildelta",
+                    "economicBase": "Landwirtschaft und Handel",
+                    "educationalReferences": "Studien zu Bubastis und Delta",
+                    "symbol": "Katze- und Tempelsymbole",
+                    "regionClassification": "Landwirtschaftlich/Delta",
+                    "famousFigures": [
+                        "Lokale Gouverneure"
+                    ],
+                    "alternateNames": [
+                        "Östliches Delta"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Bubastis",
+                        "Zagazig"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_21",
+            "translations": {
+                "en": {
+                    "name": "South Sinai",
+                    "capital": "El Tor",
+                    "type": "Desert",
+                    "importance": "Religious",
+                    "historicalLink": "Sinai",
+                    "keySites": "Saint Catherine's Monastery",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Mount Sinai and religious heritage region.",
+                    "majorEvents": "Religious history",
+                    "regionType": "Desert",
+                    "associatedDeity": "Hathor",
+                    "nileRelation": "No Nile access",
+                    "economicBase": "Tourism and religious sites",
+                    "educationalReferences": "Sinai historical studies",
+                    "symbol": "Monastery silhouette",
+                    "regionClassification": "Desert/Religious",
+                    "famousFigures": [
+                        "Religious figures"
+                    ],
+                    "alternateNames": [
+                        "Southern Sinai"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Mount Sinai",
+                        "Ras Mohammed"
+                    ]
+                },
+                "ar": {
+                    "name": "جنوب سيناء",
+                    "capital": "الطور",
+                    "type": "صحراوية",
+                    "importance": "دينية",
+                    "historicalLink": "سيناء",
+                    "keySites": "دير سانت كاترين",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة جبل سيناء والتراث الديني.",
+                    "majorEvents": "التاريخ الديني",
+                    "regionType": "صحراء",
+                    "associatedDeity": "حتحور",
+                    "nileRelation": "لا يوجد وصول للنيل",
+                    "economicBase": "السياحة والمواقع الدينية",
+                    "educationalReferences": "دراسات تاريخ سيناء",
+                    "symbol": "شكل الدير",
+                    "regionClassification": "صحراء/دينية",
+                    "famousFigures": [
+                        "الشخصيات الدينية"
+                    ],
+                    "alternateNames": [
+                        "جنوب سيناء"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "جبل سيناء",
+                        "رأس محمد"
+                    ]
+                },
+                "de": {
+                    "name": "Südsinai",
+                    "capital": "El Tor",
+                    "type": "Wüste",
+                    "importance": "Religiös",
+                    "historicalLink": "Sinai",
+                    "keySites": "Katharinenkloster",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Region des Berges Sinai und religiöses Erbe.",
+                    "majorEvents": "Religiöse Geschichte",
+                    "regionType": "Wüste",
+                    "associatedDeity": "Hathor",
+                    "nileRelation": "Kein Nilzugang",
+                    "economicBase": "Tourismus und religiöse Stätten",
+                    "educationalReferences": "Historische Sinai-Studien",
+                    "symbol": "Kloster-Silhouette",
+                    "regionClassification": "Wüste/Religiös",
+                    "famousFigures": [
+                        "Religiöse Persönlichkeiten"
+                    ],
+                    "alternateNames": [
+                        "Südliches Sinai"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Berg Sinai",
+                        "Ras Mohammed"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_22",
+            "translations": {
+                "en": {
+                    "name": "Kafr El Sheikh",
+                    "capital": "Kafr El Sheikh",
+                    "type": "Coastal",
+                    "importance": "Fishing",
+                    "historicalLink": "Delta",
+                    "keySites": "Burullus Lake",
+                    "artifactRange": "Natural",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Northern Delta fishing region.",
+                    "majorEvents": "None major",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Sobek",
+                    "nileRelation": "Rosetta and Damietta branches of Nile",
+                    "economicBase": "Fishing and agriculture",
+                    "educationalReferences": "Delta and fishing studies",
+                    "symbol": "Fish and lake icons",
+                    "regionClassification": "Coastal/Delta",
+                    "famousFigures": [
+                        "Local fishermen"
+                    ],
+                    "alternateNames": [
+                        "Kafr El Sheikh Governorate"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Rosetta",
+                        "Damietta"
+                    ]
+                },
+                "ar": {
+                    "name": "كفر الشيخ",
+                    "capital": "كفر الشيخ",
+                    "type": "ساحلية",
+                    "importance": "الصيد",
+                    "historicalLink": "الدلتا",
+                    "keySites": "بحيرة البرلس",
+                    "artifactRange": "طبيعي",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة صيد في شمال الدلتا.",
+                    "majorEvents": "لا أحداث رئيسية",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "سوبك",
+                    "nileRelation": "فروع رشيد ودمياط للنيل",
+                    "economicBase": "الصيد والزراعة",
+                    "educationalReferences": "دراسات الدلتا والصيد",
+                    "symbol": "رموز الأسماك والبحيرة",
+                    "regionClassification": "ساحلية/دلتا",
+                    "famousFigures": [
+                        "الصيادون المحليون"
+                    ],
+                    "alternateNames": [
+                        "محافظة كفر الشيخ"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "رشيد",
+                        "دمياط"
+                    ]
+                },
+                "de": {
+                    "name": "Kafr El Sheikh",
+                    "capital": "Kafr El Sheikh",
+                    "type": "Küste",
+                    "importance": "Fischerei",
+                    "historicalLink": "Delta",
+                    "keySites": "Burullus-See",
+                    "artifactRange": "Natürlich",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Fischereiregion im nördlichen Delta.",
+                    "majorEvents": "Keine größeren Ereignisse",
+                    "regionType": "Küste",
+                    "associatedDeity": "Sobek",
+                    "nileRelation": "Rosetta- und Damietta-Nilarme",
+                    "economicBase": "Fischerei und Landwirtschaft",
+                    "educationalReferences": "Delta- und Fischereistudien",
+                    "symbol": "Fisch- und Seesymbole",
+                    "regionClassification": "Küste/Delta",
+                    "famousFigures": [
+                        "Lokale Fischer"
+                    ],
+                    "alternateNames": [
+                        "Kafr El Sheikh Gouvernorat"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Rosetta",
+                        "Damietta"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_23",
+            "translations": {
+                "en": {
+                    "name": "Matrouh",
+                    "capital": "Matrouh",
+                    "type": "Coastal",
+                    "importance": "Desert",
+                    "historicalLink": "World War II",
+                    "keySites": "War Cemeteries",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Western desert coastline.",
+                    "majorEvents": "WWII battles",
+                    "regionType": "Coastal",
+                    "associatedDeity": "Bastet",
+                    "nileRelation": "Near Mediterranean, no Nile",
+                    "economicBase": "Fishing and tourism",
+                    "educationalReferences": "WWII and coastal studies",
+                    "symbol": "War cemetery monuments",
+                    "regionClassification": "Coastal/Desert",
+                    "famousFigures": [
+                        "WWII military leaders"
+                    ],
+                    "alternateNames": [
+                        "Western Matrouh"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Siwa",
+                        "Alexandria"
+                    ]
+                },
+                "ar": {
+                    "name": "مطروح",
+                    "capital": "مطروح",
+                    "type": "ساحلية",
+                    "importance": "صحراوية",
+                    "historicalLink": "الحرب العالمية الثانية",
+                    "keySites": "مقابر الحرب",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "ساحل الصحراء الغربية.",
+                    "majorEvents": "معارك الحرب العالمية الثانية",
+                    "regionType": "ساحلية",
+                    "associatedDeity": "باستت",
+                    "nileRelation": "قريبة من البحر المتوسط، بدون نيل",
+                    "economicBase": "الصيد والسياحة",
+                    "educationalReferences": "دراسات الحرب العالمية الثانية والساحل",
+                    "symbol": "معالم مقابر الحرب",
+                    "regionClassification": "ساحلية/صحراء",
+                    "famousFigures": [
+                        "قادة عسكريون في الحرب العالمية الثانية"
+                    ],
+                    "alternateNames": [
+                        "مطروح الغربية"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "سيوة",
+                        "الإسكندرية"
+                    ]
+                },
+                "de": {
+                    "name": "Matrouh",
+                    "capital": "Matrouh",
+                    "type": "Küste",
+                    "importance": "Wüste",
+                    "historicalLink": "Zweiter Weltkrieg",
+                    "keySites": "Kriegsfriedhöfe",
+                    "artifactRange": "10–100",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Westliche Wüstenküste.",
+                    "majorEvents": "Zweiter Weltkrieg Schlachten",
+                    "regionType": "Küste",
+                    "associatedDeity": "Bastet",
+                    "nileRelation": "In der Nähe des Mittelmeers, kein Nil",
+                    "economicBase": "Fischerei und Tourismus",
+                    "educationalReferences": "WWII- und Küstenstudien",
+                    "symbol": "Denkmäler der Kriegsfriedhöfe",
+                    "regionClassification": "Küste/Wüste",
+                    "famousFigures": [
+                        "Militärführer des Zweiten Weltkriegs"
+                    ],
+                    "alternateNames": [
+                        "Westmatrouh"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Siwa",
+                        "Alexandria"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_24",
+            "translations": {
+                "en": {
+                    "name": "Luxor",
+                    "capital": "Luxor",
+                    "type": "Historic capital",
+                    "importance": "Ancient",
+                    "historicalLink": "Thebes",
+                    "keySites": "Karnak Temple",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "Ancient capital",
+                    "period": "New Kingdom",
+                    "shortHistory": "Ancient Thebes, one of Egypt's greatest capitals.",
+                    "majorEvents": "New Kingdom campaigns",
+                    "regionType": "Nile",
+                    "associatedDeity": "Amun-Ra",
+                    "nileRelation": "Nile Valley, Upper Egypt",
+                    "economicBase": "Temple economy and agriculture",
+                    "educationalReferences": "Egyptology, Thebes studies",
+                    "symbol": "Obelisks and temples",
+                    "regionClassification": "Historic/Nile",
+                    "famousFigures": [
+                        "Pharaohs of the New Kingdom"
+                    ],
+                    "alternateNames": [
+                        "Thebes"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Karnak",
+                        "Luxor West Bank"
+                    ]
+                },
+                "ar": {
+                    "name": "الأقصر",
+                    "capital": "الأقصر",
+                    "type": "عاصمة تاريخية",
+                    "importance": "قديمة",
+                    "historicalLink": "طيبة",
+                    "keySites": "معبد الكرنك",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "عاصمة قديمة",
+                    "period": "الدولة الحديثة",
+                    "shortHistory": "طيبة القديمة، إحدى أعظم عواصم مصر.",
+                    "majorEvents": "حملات الدولة الحديثة",
+                    "regionType": "نيل",
+                    "associatedDeity": "آمون رع",
+                    "nileRelation": "وادي النيل، صعيد مصر",
+                    "economicBase": "اقتصاد المعابد والزراعة",
+                    "educationalReferences": "علم المصريات، دراسات طيبة",
+                    "symbol": "مسلات ومعابد",
+                    "regionClassification": "تاريخية/نيلية",
+                    "famousFigures": [
+                        "الفراعنة في الدولة الحديثة"
+                    ],
+                    "alternateNames": [
+                        "طيبة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الكرنك",
+                        "الضفة الغربية للأقصر"
+                    ]
+                },
+                "de": {
+                    "name": "Luxor",
+                    "capital": "Luxor",
+                    "type": "Historische Hauptstadt",
+                    "importance": "Antik",
+                    "historicalLink": "Theben",
+                    "keySites": "Karnak-Tempel",
+                    "artifactRange": "1000+",
+                    "capitalStatus": "Antike Hauptstadt",
+                    "period": "Neues Reich",
+                    "shortHistory": "Das antike Theben, eine der größten Hauptstädte Ägyptens.",
+                    "majorEvents": "Feldzüge des Neuen Reiches",
+                    "regionType": "Nil",
+                    "associatedDeity": "Amun-Ra",
+                    "nileRelation": "Niltal, Oberägypten",
+                    "economicBase": "Tempelwirtschaft und Landwirtschaft",
+                    "educationalReferences": "Ägyptologie, Theben-Studien",
+                    "symbol": "Obelisken und Tempel",
+                    "regionClassification": "Historisch/Nil",
+                    "famousFigures": [
+                        "Pharaonen des Neuen Reiches"
+                    ],
+                    "alternateNames": [
+                        "Theben"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Karnak",
+                        "Westbank Luxor"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_25",
+            "translations": {
+                "en": {
+                    "name": "Qena",
+                    "capital": "Qena",
+                    "type": "Agricultural",
+                    "importance": "Upper Egypt",
+                    "historicalLink": "Dendera",
+                    "keySites": "Dendera Temple",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Nile Valley region near Dendera.",
+                    "majorEvents": "None major",
+                    "regionType": "Nile",
+                    "associatedDeity": "Hathor",
+                    "nileRelation": "Nile Valley, Upper Egypt",
+                    "economicBase": "Agriculture, trade",
+                    "educationalReferences": "Dendera studies",
+                    "symbol": "Temple icons",
+                    "regionClassification": "Agricultural/Nile",
+                    "famousFigures": [
+                        "Local governors"
+                    ],
+                    "alternateNames": [
+                        "Ancient Qena"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Luxor",
+                        "Naqada"
+                    ]
+                },
+                "ar": {
+                    "name": "قنا",
+                    "capital": "قنا",
+                    "type": "زراعية",
+                    "importance": "صعيد مصر",
+                    "historicalLink": "دندرة",
+                    "keySites": "معبد دندرة",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة وادي النيل بالقرب من دندرة.",
+                    "majorEvents": "لا أحداث رئيسية",
+                    "regionType": "نيل",
+                    "associatedDeity": "حتحور",
+                    "nileRelation": "وادي النيل، صعيد مصر",
+                    "economicBase": "الزراعة والتجارة",
+                    "educationalReferences": "دراسات دندرة",
+                    "symbol": "رموز المعابد",
+                    "regionClassification": "زراعية/نيلية",
+                    "famousFigures": [
+                        "الحكام المحليون"
+                    ],
+                    "alternateNames": [
+                        "قنا القديمة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "الأقصر",
+                        "نقادة"
+                    ]
+                },
+                "de": {
+                    "name": "Qena",
+                    "capital": "Qena",
+                    "type": "Landwirtschaftlich",
+                    "importance": "Oberägypten",
+                    "historicalLink": "Dendera",
+                    "keySites": "Dendera-Tempel",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Niltalregion nahe Dendera.",
+                    "majorEvents": "Keine größeren Ereignisse",
+                    "regionType": "Nil",
+                    "associatedDeity": "Hathor",
+                    "nileRelation": "Niltal, Oberägypten",
+                    "economicBase": "Landwirtschaft, Handel",
+                    "educationalReferences": "Dendera-Studien",
+                    "symbol": "Tempelsymbole",
+                    "regionClassification": "Landwirtschaftlich/Nil",
+                    "famousFigures": [
+                        "Lokale Gouverneure"
+                    ],
+                    "alternateNames": [
+                        "Altes Qena"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Luxor",
+                        "Naqada"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_26",
+            "translations": {
+                "en": {
+                    "name": "North Sinai",
+                    "capital": "Arish",
+                    "type": "Strategic",
+                    "importance": "Border",
+                    "historicalLink": "Modern",
+                    "keySites": "Forts",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Not a capital",
+                    "period": "Modern",
+                    "shortHistory": "Strategic border region.",
+                    "majorEvents": "Modern conflicts",
+                    "regionType": "Desert",
+                    "associatedDeity": "Set",
+                    "nileRelation": "No Nile access",
+                    "economicBase": "Border security, limited agriculture",
+                    "educationalReferences": "Modern Sinai studies",
+                    "symbol": "Fort silhouette",
+                    "regionClassification": "Desert/Strategic",
+                    "famousFigures": [
+                        "Military commanders"
+                    ],
+                    "alternateNames": [
+                        "Northern Sinai"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "South Sinai",
+                        "Gaza"
+                    ]
+                },
+                "ar": {
+                    "name": "شمال سيناء",
+                    "capital": "العريش",
+                    "type": "استراتيجية",
+                    "importance": "حدودية",
+                    "historicalLink": "حديثة",
+                    "keySites": "الحصون",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "ليست عاصمة",
+                    "period": "حديث",
+                    "shortHistory": "منطقة حدودية استراتيجية.",
+                    "majorEvents": "نزاعات حديثة",
+                    "regionType": "صحراء",
+                    "associatedDeity": "ست",
+                    "nileRelation": "لا وصول للنيل",
+                    "economicBase": "أمن حدود، زراعة محدودة",
+                    "educationalReferences": "دراسات سيناء الحديثة",
+                    "symbol": "شكل الحصن",
+                    "regionClassification": "صحراء/استراتيجية",
+                    "famousFigures": [
+                        "القادة العسكريون"
+                    ],
+                    "alternateNames": [
+                        "شمال سيناء"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "جنوب سيناء",
+                        "غزة"
+                    ]
+                },
+                "de": {
+                    "name": "Nordsinai",
+                    "capital": "Arish",
+                    "type": "Strategisch",
+                    "importance": "Grenze",
+                    "historicalLink": "Modern",
+                    "keySites": "Festungen",
+                    "artifactRange": "0–10",
+                    "capitalStatus": "Keine Hauptstadt",
+                    "period": "Modern",
+                    "shortHistory": "Strategische Grenzregion.",
+                    "majorEvents": "Moderne Konflikte",
+                    "regionType": "Wüste",
+                    "associatedDeity": "Set",
+                    "nileRelation": "Kein Nilzugang",
+                    "economicBase": "Grenzsicherung, begrenzte Landwirtschaft",
+                    "educationalReferences": "Moderne Sinai-Studien",
+                    "symbol": "Festungssilhouette",
+                    "regionClassification": "Wüste/Strategisch",
+                    "famousFigures": [
+                        "Militärkommandeure"
+                    ],
+                    "alternateNames": [
+                        "Nordsinai"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Südsinai",
+                        "Gaza"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "gov_27",
+            "translations": {
+                "en": {
+                    "name": "Sohag",
+                    "capital": "Sohag",
+                    "type": "Historic",
+                    "importance": "Religious",
+                    "historicalLink": "Abydos",
+                    "keySites": "Abydos Temples",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Historical",
+                    "period": "Early Dynastic",
+                    "shortHistory": "Near Abydos, one of Egypt's holiest sites.",
+                    "majorEvents": "Early dynastic burials",
+                    "regionType": "Nile",
+                    "associatedDeity": "Osiris",
+                    "nileRelation": "Nile Valley, Upper Egypt",
+                    "economicBase": "Temple-centered agriculture",
+                    "educationalReferences": "Abydos and early dynastic studies",
+                    "symbol": "Temple pillars",
+                    "regionClassification": "Historic/Nile",
+                    "famousFigures": [
+                        "Early dynastic kings"
+                    ],
+                    "alternateNames": [
+                        "Ancient Sohag"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Abydos",
+                        "Akhmim"
+                    ]
+                },
+                "ar": {
+                    "name": "سوهاج",
+                    "capital": "سوهاج",
+                    "type": "تاريخية",
+                    "importance": "دينية",
+                    "historicalLink": "أبيدوس",
+                    "keySites": "معابد أبيدوس",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "تاريخية",
+                    "period": "الدولة المبكرة",
+                    "shortHistory": "بالقرب من أبيدوس، أحد أقدس المواقع في مصر.",
+                    "majorEvents": "دفنات الدولة المبكرة",
+                    "regionType": "نيل",
+                    "associatedDeity": "أوزوريس",
+                    "nileRelation": "وادي النيل، صعيد مصر",
+                    "economicBase": "زراعة محورية على المعابد",
+                    "educationalReferences": "أبيدوس ودراسات الدولة المبكرة",
+                    "symbol": "أعمدة المعابد",
+                    "regionClassification": "تاريخية/نيلية",
+                    "famousFigures": [
+                        "ملوك الدولة المبكرة"
+                    ],
+                    "alternateNames": [
+                        "سوهاج القديمة"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "أبيدوس",
+                        "أخميم"
+                    ]
+                },
+                "de": {
+                    "name": "Sohag",
+                    "capital": "Sohag",
+                    "type": "Historisch",
+                    "importance": "Religiös",
+                    "historicalLink": "Abydos",
+                    "keySites": "Abydos-Tempel",
+                    "artifactRange": "100–1000",
+                    "capitalStatus": "Historisch",
+                    "period": "Frühdynastisch",
+                    "shortHistory": "Nahe Abydos, einer der heiligsten Stätten Ägyptens.",
+                    "majorEvents": "Frühdynastische Bestattungen",
+                    "regionType": "Nil",
+                    "associatedDeity": "Osiris",
+                    "nileRelation": "Niltal, Oberägypten",
+                    "economicBase": "Tempelzentrierte Landwirtschaft",
+                    "educationalReferences": "Abydos- und Frühdynastische Studien",
+                    "symbol": "Tempelsäulen",
+                    "regionClassification": "Historisch/Nil",
+                    "famousFigures": [
+                        "Frühdynastische Könige"
+                    ],
+                    "alternateNames": [
+                        "Altes Sohag"
+                    ],
+                    "linkedRegionsOrNames": [
+                        "Abydos",
+                        "Akhmim"
+                    ]
+                }
+            }
+        }
+    ]
+}
