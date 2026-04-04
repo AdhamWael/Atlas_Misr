@@ -1989,6 +1989,9 @@
             });
 
             gsap.ticker.add(() => {
+                // PERFORMANCE: Skip heavy liquid mouse calculations on mobile/tablet to save power
+                if (window.innerWidth <= 1024) return;
+
                 const lerp = 0.12;
 
                 // Liquid motion for bubble
@@ -2007,14 +2010,14 @@
             // Smooth Scroll Setup
             // Enhanced Smooth Scroll Setup
             const lenis = new Lenis({
-                lerp: 0.07, // Lower lerp = smoother/slower, higher = snappier
-                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-                direction: 'vertical',
-                gestureDirection: 'vertical',
+                lerp: 0.05, // Even smoother (lower value = slower transition)
+                duration: 1.5,
+                orientation: 'vertical',
+                gestureOrientation: 'vertical',
                 smoothWheel: true,
-                wheelMultiplier: 1.1,
-                smoothTouch: false,
-                touchMultiplier: 2,
+                wheelMultiplier: 0.8,
+                smoothTouch: true, // Enabled for consistent premium feel on mobile
+                touchMultiplier: 1.2, // Reduced for slower mobile scroll
                 infinite: false,
             });
 

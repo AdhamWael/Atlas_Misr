@@ -2043,10 +2043,13 @@ window.startLegacyJourney = function () {
             preloader.classList.add('active');
             document.body.style.overflow = 'hidden';
 
+            // Faster initial load for mobile users
+            const loaderDuration = window.innerWidth <= 768 ? 3000 : 5000;
+
             setTimeout(() => {
                 preloader.classList.add('fade-out');
                 document.body.style.overflow = '';
-            }, 5000);
+            }, loaderDuration);
         }
     }
 };
@@ -3163,19 +3166,22 @@ function initialize() {
                 ScrollTrigger.config({
                     limitCallbacks: true,
                     ignoreMobileResize: true,
-                    syncInterval: 100
+                    syncInterval: 100,
+                    autoTunnel: true,
+                    fastScrollEnd: true
                 });
             }
         }
         if (typeof Lenis !== 'undefined') {
             window.lenis = new Lenis({
-                lerp: 0.1,             // Slightly more responsive
-                duration: 1.0,          // Faster transition
-                touchMultiplier: 2.0,   // Better mobile feel
-                wheelMultiplier: 1.0,
+                lerp: 0.05,            // Synchronized with index.html (slower/smoother)
+                duration: 1.5,
+                touchMultiplier: 1.2,
+                wheelMultiplier: 0.8,
                 syncTouch: true,
+                smoothTouch: true,      // Enabled for better mobile experience
                 smoothWheel: true,
-                autoRaf: true           // Let Lenis handle its own RAF for better perf
+                autoRaf: true
             });
 
             const progressBar = document.querySelector('.scroll-progress-bar');
@@ -4991,7 +4997,7 @@ function initHouseEvolution() {
                 trigger: evoSection,
                 start: "top bottom",
                 end: "bottom top",
-                scrub: true
+                scrub: 1
             }
         });
     }
@@ -5031,7 +5037,7 @@ function initHouseEvolution() {
                             trigger: step,
                             start: "top bottom",
                             end: "bottom top",
-                            scrub: true
+                            scrub: 1
                         }
                     }
                 );
