@@ -4122,7 +4122,7 @@ const guideStepsTrans = {
     ar: [
         { id: 'search', title: 'قاعدة البيانات المركزية', text: 'محرك بحث متطور يتيح لك الوصول الفوري لأي بقعة جغرافية في التاريخ المصري بلمح البصر.' },
         { id: 'zoom', title: 'التحكم الهيكلي', text: 'أدوات ضبط المقياس؛ تتيح لك الانتقال من الرؤية الشمولية للأقاليم إلى التفاصيل الدقيقة لكل محافظة.' },
-        { id: 'layers', title: 'تخصيص العرض', text: 'هنا يمكنك التحكم في طبقات البيانات، من إظهار الطرق التاريخية إلى تبديل نمط الخريطة بالكامل.' },
+        { id: 'story', title: 'القصة التفاعلية', text: 'استمتع برحلة سينمائية تسرد تاريخ أقاليم مصر بصوت درامي مؤثر.' },
         { id: 'compare', title: 'محلل التباين', text: 'فعل هذا الوضع لاختيار منطقتين وإجراء مقارنة إحصائية وجغرافية فورية بين تطورهما الإداري.' },
         { id: 'counter', title: 'فهرس الوحدات الحية', text: 'عداد ذكي يعكس إجمالي الوحدات الإدارية المسجلة حالياً في الأرشيف طبقاً لبروتوكول الحقبة المفعلة.' },
         { id: 'status', title: 'مسجل الإحداثيات', text: 'مُسجل تفاعلي يحدد الموقع النشط حالياً مع نبضات "أورب" بصرية تتبع عملية المسح التاريخي.' },
@@ -4131,7 +4131,7 @@ const guideStepsTrans = {
     en: [
         { id: 'search', title: 'Central Database', text: 'Advanced search engine allowing instant access to any geographical spot in Egyptian history.' },
         { id: 'zoom', title: 'Structural Control', text: 'Scaling tools; transition from a holistic view of regions to granular provincial details.' },
-        { id: 'layers', title: 'Display Customization', text: 'Control data layers here, from historical roads to complete map style toggles.' },
+        { id: 'story', title: 'Interactive Story', text: 'Enjoy a cinematic journey narrating the history of Egyptian Nomes with dramatic voiceover.' },
         { id: 'compare', title: 'Contrast Analyzer', text: 'Activate this mode to pick two regions and perform instant statistical comparisons.' },
         { id: 'counter', title: 'Live Unit Index', text: 'Smart counter reflecting total administrative units registered in the current Archive protocol.' },
         { id: 'status', title: 'Coordinate Logger', text: 'Interactive logger tracking the active location with visual "Orb" pulses.' },
@@ -4140,7 +4140,7 @@ const guideStepsTrans = {
     de: [
         { id: 'search', title: 'Zentrale Datenbank', text: 'Fortschrittliche Suchmaschine für den sofortigen Zugriff auf jeden geografischen Punkt.' },
         { id: 'zoom', title: 'Strukturkontrolle', text: 'Werkzeuge zur Skalierung; Wechsel von der ganzheitlichen Regionssicht zu Details.' },
-        { id: 'layers', title: 'Anzeige-Anpassung', text: 'Steuern Sie hier Datenschichten, von historischen Straßen bis zu Kartenstilen.' },
+        { id: 'story', title: 'Interaktive Geschichte', text: 'Genießen Sie eine filmische Reise, die die Geschichte der ägyptischen Gaue mit dramatischer Stimme erzählt.' },
         { id: 'compare', title: 'Kontrastanalysator', text: 'Aktivieren Sie diesen Modus, um zwei Regionen statistisch zu vergleichen.' },
         { id: 'counter', title: 'Live-Einheitenindex', text: 'Intelligenter Zähler, der die im aktuellen Protokoll registrierten Einheiten anzeigt.' },
         { id: 'status', title: 'Koordinaten-Logger', text: 'Interaktiver Logger, der den aktiven Standort verfolgt.' },
@@ -5522,31 +5522,31 @@ window.startStoryMode = function () {
         {
             regions: [],
             text: 'قبل الفراعنة، قبل التوحيد، قبل أن تُنحت أولى الهيروغليفية في الحجر — كانت وادي النيل مقسّمةً إلى أراضٍ منفصلة. لكلٍّ منها إلهها. ولكلٍّ منها رمزها. ولكلٍّ منها روحها.',
-            scale: 1.1, x: 0, y: 0, dur: 3, audio: 'assets/audio/00_intro_1.wav'
+            scale: 1.1, x: 0, y: 0, dur: 19, audio: 'assets/audio/0.ogg'
         },
         // 1 — INTRO continued
         {
             regions: [],
             text: 'سمّاها المصريون القدماء "سپات" — والإغريق من بعدهم سمّوها "نوم". وكانت اثنتين وأربعين مقاطعة، كأضلاع في جسد مصر الحي.\n\nطالما جرى النيل، ستظل الحدود القديمة تنبض تحت كل خريطة جديدة.',
-            scale: 1.0, x: 0, y: 0, dur: 3, audio: 'assets/audio/01_intro_2.mp3'
+            scale: 1.0, x: 0, y: 0, dur: 20, audio: 'assets/audio/1.mp4'
         },
         // 2 — ASWAN: Ta-Seti, Nome 1
         {
             regions: ['sohag'],
             text: 'بدأت الحكاية من الجنوب، من إقليم ثني (أبيدوس)، حيث نهض الملك "مينا" حاملاً حلمًا عظيمًا، فوحد القطرين وكتب أول سطر في تاريخ الدولة المصرية.',
-            scale: 3.2, x: -20, y: -320, dur: 7, audio: 'assets/audio/02_aswan.mp3'
+            scale: 3.2, x: -20, y: -320, dur: 7, audio: 'assets/audio/2.ogg'
         },
         // 3 — ASWAN + LUXOR: Nome 2, Edfu
         {
             regions: ['luxor'],
             text: 'ومع تعاقب الزمن، وعندما كادت مصر أن تسقط تحت وطأة الغزاة، نهضت واسيت (الأقصر) كقلبٍ نابض بالمقاومة، فخرج منها أبطال طردوا الهكسوس وأسسوا أعظم إمبراطورية عرفها المصريون.',
-            scale: 2.9, x: -15, y: -270, dur: 7, audio: 'assets/audio/03_edfu.mp3'
+            scale: 2.9, x: -15, y: -270, dur: 7, audio: 'assets/audio/3.ogg'
         },
         // 4 — QENA + LUXOR: Nekhen, Waset, Dendara
         {
             regions: ['asyut'],
             text: 'وفي قلب البلاد، وقف أتف-خنت (أسيوط) كميزان القوة، من يسيطر عليه يمتلك مفتاح الحكم، فكان الحارس الصامت لمصير مصر.',
-            scale: 2.7, x: -10, y: -200, dur: 8, audio: 'assets/audio/04_luxor.mp3'
+            scale: 2.7, x: -10, y: -200, dur: 14, audio: 'assets/audio/4.ogg'
         },
         // 5 — QENA solo: Dendara, Nomes 5 & 6
         {
@@ -5570,7 +5570,7 @@ window.startStoryMode = function () {
         {
             regions: [],
             text: 'مصر ليست مجرد أرض تُسكن؛ وأخيرًا، حين خفت بريق قوتها، أشرقت سابو-رسي (صا الحجر) من جديد، لتقود نهضة أخيرة، تطرد الآشوريين، وتعلن للعالم أن روح مصر خالدة لا تموت. 𓋹',
-            scale: 1.0, x: 0, y: 0, dur: 8, audio: 'assets/audio/16_outro.mp3'
+            scale: 1.0, x: 0, y: 0, dur: 13, audio: 'assets/audio/8.ogg'
         }
     ];
 

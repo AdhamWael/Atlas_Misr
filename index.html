@@ -1732,6 +1732,15 @@
 
     <!-- 🤖 PERSISTENT HELP ASSISTANT (Gala Bot) -->
     <div class="gala-assistant-trigger" id="gala-bot" onclick="toggleBotChat()" title="تحتاج مساعدة؟">
+        <button class="bot-help-action" title="Help" onclick="event.stopPropagation(); toggleBotChat()">?</button>
+        <div class="bot-era-controls">
+            <button class="bot-era-btn" title="Play Story Mode" onclick="event.stopPropagation(); startStoryMode()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+            </button>
+        </div>
         <div class="bot-bubble t-bot-help">تحتاج مساعدة؟</div>
         <div class="bot-core">
             <div class="bot-eye"></div>
