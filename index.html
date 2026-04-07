@@ -149,8 +149,8 @@
         </div>
 
         <p class="hero-sub t-hero-intro" id="intro-text">
-            رحلة تفاعلية فاخرة عبر ٥٠٠٠ عام من التاريخ المصري. من الأقاليم الفرعونية الـ ٤٢ إلى المحافظات الحديثة الـ
-            ٢٧، استكشف كيف تغيرت الجغرافيا الإدارية مع تغير العصور.
+            من الأقاليم في مصر القديمة، التي كان يحكمها حكام محليون، إلى المحافظات في مصر الحديثة تحت الإدارة المركزية،
+            يظل التنظيم الإقليمي أساس استقرار الدولة
         </p>
 
         <div class="hero-actions">
@@ -734,13 +734,12 @@
                 <div class="thematic-narrative">
                     <div class="tn-eyebrow t-quote-eyebrow">في سجلات التاريخ</div>
                     <div class="tn-quote t-quote-main">
-                        لكل إقليم قديم <em>حكايةٌ</em> تمتد من عبادة <span>الآلهة والمعابد</span> إلى الثقل الإداري
-                        الحديث. هذه المقارنة تكشف كيف حافظت الجغرافيا المصرية على <em>هويتها</em> رغم تغيّر
-                        <span>الحضارات</span>.
+                        العصر الفرعوني، قسّم الفراعنة مصر إلى 42 إقليماً (نُوم)، لكل إقليم حاكمه الخاص، وعاصمته المحلية
+                        ومعبوده الفريد، مما مكّن الدولة من إدارة أراضيها الشاسعة بكفاءة مذهلة
                     </div>
                     <div class="tn-citation">
                         <span class="tn-line"></span>
-                        <span class="t-quote-citation">منهجية عبقرية المكان</span>
+                        <span class="t-quote-citation">عبقرية التنظيم الإداري</span>
                         <span class="tn-line"></span>
                     </div>
                 </div>
@@ -884,7 +883,7 @@
         <div class="wrap-wide">
             <div class="sec-header centered">
                 <p class="sec-eyebrow t-pillars-eyebrow">سجل السيادة</p>
-                <h2 class="t-pillars-title">أعمدة الأقاليم التاريخية</h2>
+                <h2 class="t-pillars-title">الأقاليم التاريخية</h2>
             </div>
 
             <div class="pillars-container">
@@ -1989,9 +1988,6 @@
             });
 
             gsap.ticker.add(() => {
-                // PERFORMANCE: Skip heavy liquid mouse calculations on mobile/tablet to save power
-                if (window.innerWidth <= 1024) return;
-
                 const lerp = 0.12;
 
                 // Liquid motion for bubble
@@ -2044,14 +2040,33 @@
         });
     </script>
     <script>
-        // Toggle Mobile Hamburger Menu
+        // Toggle Mobile Hamburger Menu with Scroll Lock
         function toggleMobileMenu() {
             var navIsland = document.querySelector('.nav-island');
-            navIsland.classList.toggle('menu-open');
             var btn = document.querySelector('.mobile-menu-btn');
-            var isExpanded = btn.getAttribute('aria-expanded') === 'true';
-            btn.setAttribute('aria-expanded', !isExpanded);
+            var isOpen = navIsland.classList.toggle('menu-open');
+
+            btn.setAttribute('aria-expanded', isOpen);
+
+            // Body Scroll Lock (compatible with Lenis)
+            if (isOpen) {
+                if (window.lenis) window.lenis.stop();
+                document.body.classList.add('menu-locked');
+            } else {
+                if (window.lenis) window.lenis.start();
+                document.body.classList.remove('menu-locked');
+            }
         }
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navIsland = document.querySelector('.nav-island');
+                if (navIsland.classList.contains('menu-open')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
     </script>
     <script src="js/hieroEngine.js"></script>
     <script src="js/main.js"></script>

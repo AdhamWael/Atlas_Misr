@@ -266,29 +266,12 @@ body.is-scrolling .hero-top-bar {
 .pillar-item,
 .region,
 .detail-panel,
-.hero-map-integrated,
-.era-monument-row {
+.hero-map-integrated {
     will-change: transform, opacity;
     -webkit-backface-visibility: hidden;
     backface-visibility: hidden;
     transform: translateZ(0);
     /* Force GPU */
-}
-
-/* Content Visibility for heavy sections - Lighter Loading */
-.era-journey-section,
-.linguistic-journey-section,
-.historical-monuments-section,
-.admin-intel-section {
-    content-visibility: auto;
-    contain-intrinsic-size: 1px 1000px;
-}
-
-#egypt-map {
-    contain: layout size;
-    /* Performance containment */
-    image-rendering: optimizeSpeed;
-    /* Render hint for mobile */
 }
 
 html {
@@ -1969,8 +1952,8 @@ body.tablet-ready .tablet-scroll-hint {
 }
 
 .hud-dock-btn {
-    width: 40px;
-    height: 40px;
+    width: 34px;
+    height: 34px;
     border-radius: 50%;
     border: none;
     background: transparent;
@@ -1979,7 +1962,7 @@ body.tablet-ready .tablet-scroll-hint {
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    font-size: 1.1rem;
+    font-size: 0.95rem;
     font-weight: 500;
     transition: all 0.3s var(--ease);
 }
@@ -2006,7 +1989,7 @@ body.tablet-ready .tablet-scroll-hint {
 /* ENHANCED Data Strip */
 .hud-data-strip {
     position: absolute;
-    bottom: 40px;
+    bottom: 24px;
     left: 50%;
     transform: translateX(-50%);
     display: flex;
@@ -2016,8 +1999,8 @@ body.tablet-ready .tablet-scroll-hint {
     backdrop-filter: blur(25px) saturate(180%);
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 100px;
-    padding: 8px 24px;
-    gap: 16px;
+    padding: 6px 20px;
+    gap: 12px;
     z-index: 50;
     pointer-events: auto;
     box-shadow:
@@ -9291,105 +9274,14 @@ html[dir="rtl"] .footer-links a:hover::before {
 }
 
 @media (max-width: 900px) {
-    .footer {
-        padding: 60px 0 40px;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .footer-mod-simple {
-        text-align: center;
-        padding: 0 15px;
-    }
-
-    .mod-icon-main {
-        margin: 0 auto 15px;
-    }
-
-    .vision-proclamation {
-        font-size: 1.1rem;
-        padding: 0 10px;
-    }
-
-    .simple-refs {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
     .footer-bar {
         flex-direction: column;
-        gap: 30px;
         text-align: center;
-        padding: 0 10px;
     }
 
     .footer-actions {
-        flex-direction: column-reverse;
-        gap: 25px;
-    }
-
-    .footer-legal {
-        justify-content: center;
-        width: 100%;
-    }
-
-    .footer-connect {
         flex-direction: column;
-        gap: 15px;
-    }
-
-    .connect-label {
-        padding-right: 0;
-    }
-
-    .social-icon {
-        width: 48px;
-        height: 48px;
-    }
-}
-
-/* 📱 FOOTER LANDSCAPE OPTIMIZATIONS */
-@media (max-width: 950px) and (max-height: 500px) {
-    .footer {
-        padding: 40px 0 20px;
-    }
-
-    .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
         gap: 20px;
-    }
-
-    .vision-centerpiece {
-        grid-column: span 2;
-        display: flex;
-        align-items: center;
-        gap: 20px;
-        text-align: right;
-    }
-
-    .vision-centerpiece .vision-scroll-wrapper {
-        margin-top: 0;
-    }
-
-    .footer-bar {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .footer-copy {
-        width: 100%;
-        font-size: 0.8rem;
-    }
-
-    .footer-bottom {
-        margin-top: 40px;
-        padding-top: 30px;
     }
 }
 
@@ -9707,7 +9599,7 @@ html[dir="rtl"] .footer-links a:hover::before {
 
 .hud-top-bar {
     position: absolute;
-    top: 44px;
+    top: 30px;
     right: 24px;
     left: 24px;
     display: flex;
@@ -9718,7 +9610,7 @@ html[dir="rtl"] .footer-links a:hover::before {
 }
 
 .hud-search-wrapper {
-    width: 220px;
+    width: 180px;
     transition: all 0.4s var(--ease);
     pointer-events: auto;
 }
@@ -9736,8 +9628,8 @@ html[dir="rtl"] .footer-links a:hover::before {
     backdrop-filter: blur(20px);
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 100px;
-    padding: 0 16px;
-    height: 44px;
+    padding: 0 14px;
+    height: 36px;
     width: 100%;
     color: var(--c-text);
     transition: all 0.4s var(--ease);
@@ -9766,8 +9658,8 @@ html[dir="rtl"] .footer-links a:hover::before {
     backdrop-filter: blur(12px);
     border: 1px solid rgba(var(--c-accent-rgb), 0.3);
     border-radius: 12px;
-    height: 44px;
-    padding: 0 18px;
+    height: 36px;
+    padding: 0 14px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -9786,7 +9678,7 @@ html[dir="rtl"] .footer-links a:hover::before {
 
 .hud-control-btn.icon-btn {
     padding: 0;
-    width: 44px;
+    width: 36px;
     border-radius: 0;
     border: none;
     border-left: 1px solid rgba(255, 255, 255, 0.1);
@@ -11919,51 +11811,6 @@ html[dir="ltr"] .t-num {
     text-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
 }
 
-/* 💎 Holographic Language Selection Effect */
-.hiero-selector-item.active {
-    color: #fff;
-    background: rgba(var(--c-accent-rgb), 0.2);
-    border-color: rgba(var(--c-accent-rgb), 0.5);
-    box-shadow: 0 0 20px rgba(var(--c-accent-rgb), 0.3);
-}
-
-.hiero-selector-item.active::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    border: 1px solid var(--c-accent);
-    animation: hieroPulseBox 2s infinite;
-}
-
-@keyframes hieroPulseBox {
-    0% {
-        transform: scale(1);
-        opacity: 1;
-    }
-
-    100% {
-        transform: scale(1.1);
-        opacity: 0;
-    }
-}
-
-@media (max-width: 768px) {
-    .j-title {
-        font-size: clamp(2rem, 10vw, 3.5rem) !important;
-        margin-bottom: 20px !important;
-    }
-
-    .j-subtitle {
-        font-size: 0.95rem !important;
-        padding: 0 20px;
-    }
-
-    .header-status {
-        margin-bottom: 25px !important;
-    }
-}
-
 .hiero-title::before,
 .hiero-title::after {
     position: absolute;
@@ -12484,7 +12331,7 @@ html[dir="rtl"] .hiero-selector-glow {
     .hiero-divider {
         width: 100%;
         height: 1px;
-        margin: 15px 0;
+        margin: 0;
     }
 
     .hiero-divider-icon {
@@ -12498,94 +12345,17 @@ html[dir="rtl"] .hiero-selector-glow {
     }
 }
 
-@media (max-width: 768px) {
-    .hiero-direction-bar {
-        padding: 15px 20px;
-        flex-direction: column;
-        gap: 15px;
-        text-align: center;
-    }
-
-    .hiero-swap-btn {
-        transform: rotate(90deg);
+@media (max-width: 600px) {
+    .hiero-panel {
+        padding: 30px 20px;
     }
 
     .hiero-title {
-        font-size: clamp(1.8rem, 8vw, 2.5rem);
-        padding: 15px 40px;
-    }
-
-    .hiero-title::before,
-    .hiero-title::after {
-        display: none;
-        /* Hide side icons on small screens to avoid overflow */
-    }
-
-    .hiero-eyebrow {
-        margin-left: 0;
-        letter-spacing: 3px;
-        padding: 8px 15px;
-        font-size: 0.7rem;
-    }
-
-    .hiero-subtitle {
-        font-size: 1rem;
-        margin-top: 25px;
-    }
-
-    .hiero-glyph-cards {
-        overflow-x: auto;
-        display: flex;
-        flex-wrap: nowrap !important;
-        padding: 5px 5px 20px;
-        -webkit-overflow-scrolling: touch;
-        gap: 12px;
-        justify-content: flex-start;
-    }
-
-    .glyph-card {
-        flex: 0 0 85px !important;
-        /* Force side-scrolling cards for better UX */
-        min-width: 85px !important;
-    }
-
-    .hiero-textarea,
-    .hiero-output {
-        min-height: 140px;
-        font-size: 1.25rem;
-    }
-
-    .hiero-panel-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px !important;
-    }
-
-    .hiero-lang-selector-v2 {
-        width: 100%;
-        justify-content: space-around;
-        padding: 6px;
-    }
-}
-
-@media (max-width: 480px) {
-    .hiero-card {
-        border-radius: 20px;
+        font-size: 2.5rem;
     }
 
     .hiero-output {
-        font-size: 1.5rem;
-    }
-
-    .hiero-ref-toggle {
-        font-size: 0.8rem;
-        padding: 15px;
-    }
-
-    .hiero-ref-chart {
-        grid-template-columns: repeat(auto-fill, minmax(65px, 1fr));
-        gap: 10px;
-        padding: 15px;
+        font-size: 1.8rem;
     }
 }
 
@@ -14895,16 +14665,29 @@ html[dir="ltr"] .season-btn:hover {
 }
 
 @media (max-width: 900px) {
+    .site-nav {
+        padding: 10px 15px;
+    }
+
     .mobile-menu-btn {
         display: block;
         position: absolute;
-        left: 20px;
+        right: 15px;
         top: 6px;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(var(--c-accent-rgb), 0.1);
+        border-radius: 12px;
+        border: 1px solid rgba(var(--c-accent-rgb), 0.2);
     }
 
     html[dir="ltr"] .mobile-menu-btn {
-        right: 20px;
-        left: auto;
+        left: 15px;
+        right: auto;
     }
 
     .nav-island {
@@ -14914,30 +14697,41 @@ html[dir="ltr"] .season-btn:hover {
         overflow: hidden;
         height: 52px;
         min-height: 52px !important;
-        transition: height 0.4s var(--ease) !important;
+        transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
         width: 100%;
-        padding-top: 10px !important;
+        max-width: 500px;
+        margin: 0 auto;
+        padding: 6px 15px !important;
         box-sizing: border-box;
+        border-radius: 100px !important;
+        background: rgba(10, 10, 15, 0.7) !important;
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
     }
 
     .nav-island.menu-open {
-        height: 480px !important;
-        padding-bottom: 20px !important;
-    }
-
-    .site-nav.scrolled .nav-island {
-        height: 52px;
-    }
-
-    .site-nav.scrolled .nav-island.menu-open {
-        height: 480px !important;
+        height: 560px !important;
+        border-radius: 32px !important;
+        padding: 20px !important;
+        background: rgba(8, 8, 12, 0.98) !important;
+        border-color: rgba(var(--c-accent-rgb), 0.3) !important;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
     }
 
     .nav-logo {
         width: 100%;
-        text-align: center;
+        height: 40px;
         display: flex;
+        align-items: center;
         justify-content: center;
+        transition: all 0.3s ease;
+    }
+
+    .nav-island.menu-open .nav-logo {
+        margin-bottom: 25px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        padding-bottom: 15px;
+        height: auto;
     }
 
     .nav-links {
@@ -14946,83 +14740,104 @@ html[dir="ltr"] .season-btn:hover {
         width: 100%;
         align-items: center;
         opacity: 0;
+        transform: translateY(20px);
         pointer-events: none;
-        transition: opacity 0.3s var(--ease);
-        margin-top: 15px;
-        gap: 10px;
+        transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        margin-top: 10px;
+        gap: 8px;
     }
 
     .nav-island.menu-open .nav-links {
         opacity: 1;
+        transform: translateY(0);
         pointer-events: auto;
     }
 
     .nav-links a {
-        white-space: normal;
-        text-align: center;
-        padding: 5px 10px;
-        width: auto;
-    }
-
-    .nav-separator {
-        display: none !important;
-    }
-
-    .era-switcher {
-        width: 80%;
-        justify-content: center;
-        margin-top: 15px;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.3s var(--ease);
-    }
-
-    .nav-island.menu-open .era-switcher {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .lang-toggle-wrapper {
-        margin-top: 15px;
         width: 100%;
-        justify-content: center;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.3s var(--ease);
-        display: flex;
+        text-align: center;
+        padding: 12px 20px;
+        font-size: 1rem;
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 14px;
+        border: 1px solid transparent;
+        transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:active {
+        background: rgba(var(--c-accent-rgb), 0.1);
+        border-color: rgba(var(--c-accent-rgb), 0.2);
+        color: var(--c-accent);
     }
 
     .nav-island.menu-open .lang-toggle-wrapper {
         opacity: 1;
         pointer-events: auto;
+        transform: translateY(0);
     }
+
+    .lang-toggle-wrapper {
+        margin-top: 20px;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.4s ease 0.2s;
+    }
+
+    /* 🍔 HAMBURGER TO 'X' ANIMATION */
+    .mobile-menu-btn svg line {
+        transition: transform 0.4s var(--ease), opacity 0.3s ease;
+        transform-origin: center;
+    }
+
+    .nav-island.menu-open .mobile-menu-btn line:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .nav-island.menu-open .mobile-menu-btn line:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+
+    .nav-island.menu-open .mobile-menu-btn line:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+}
+
+/* 🔒 Scroll Lock Class */
+body.menu-locked {
+    overflow: hidden !important;
+    height: 100vh !important;
+    width: 100vw !important;
+    position: fixed;
 }
 
 /* 📱 MOBILE LANDSCAPE ENHANCEMENT */
 @media (max-height: 540px) and (orientation: landscape) {
     .site-nav {
-        top: 12px !important;
+        top: 10px !important;
+        padding: 0 10px !important;
     }
 
     .nav-island {
-        height: 48px !important;
-        min-height: 48px !important;
+        height: 42px !important;
+        min-height: 42px !important;
         flex-direction: row !important;
-        padding: 0 20px !important;
+        padding: 0 16px !important;
         width: auto !important;
-        max-width: 95% !important;
-        padding-top: 0 !important;
-        gap: 20px !important;
+        max-width: 98% !important;
         border-radius: 100px !important;
+        background: rgba(10, 10, 15, 0.8) !important;
+        gap: 12px !important;
     }
 
     .nav-logo {
         width: auto !important;
-        margin-left: 10px;
+        margin-left: 0;
     }
 
     .nav-logo a {
-        font-size: 1.1rem !important;
+        font-size: 0.95rem !important;
     }
 
     .mobile-menu-btn {
@@ -15035,109 +14850,218 @@ html[dir="ltr"] .season-btn:hover {
         opacity: 1 !important;
         pointer-events: auto !important;
         margin-top: 0 !important;
-        gap: 15px !important;
+        gap: 8px !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 45vw;
+        /* Precision limit for tactical feel */
+        padding: 0 10px !important;
+        mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
     }
 
     .nav-links a {
         font-size: 0.75rem !important;
-        padding: 4px 8px !important;
+        padding: 4px 12px !important;
         white-space: nowrap !important;
+        background: rgba(255, 255, 255, 0.03) !important;
+        border-radius: 100px !important;
+        flex-shrink: 0;
+    }
+
+    .nav-links a:hover {
+        background: rgba(var(--c-accent-rgb), 0.1) !important;
+        color: var(--c-accent);
     }
 
     .nav-separator {
         display: block !important;
-        height: 20px !important;
+        height: 16px !important;
         width: 1px !important;
-    }
-
-    /* Hide less important items to save space */
-    .nav-links a:nth-child(n+5) {
-        display: none !important;
+        background: rgba(255, 255, 255, 0.15);
+        flex-shrink: 0;
     }
 
     .era-switcher,
     .lang-toggle-wrapper {
-        display: visible !important;
-        font-size: 0.75rem !important;
-        height: 40px;
-        padding-top: 0px !important;
-        padding-bottom: 0px !important;
+        display: flex !important;
+        font-size: 0.7rem !important;
+        height: 30px;
+        padding: 0 !important;
     }
+
+    .lang-toggle {
+        padding: 2px 8px !important;
+    }
+
+    /* 🛰️ VERTICAL FLOATING HUD RADAR (LANDSCAPE) */
+    .hud-top-bar {
+        position: absolute !important;
+        top: 50% !important;
+        right: 15px !important;
+        left: auto !important;
+        transform: translateY(-50%) !important;
+        width: 52px !important;
+        height: auto !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+        z-index: 200 !important;
+    }
+
+    .hud-search-wrapper {
+        width: 44px !important;
+        height: 44px !important;
+        overflow: hidden !important;
+    }
+
+    .search-box {
+        width: 44px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+        border-radius: 50% !important;
+    }
+
+    .search-box input {
+        display: none !important;
+        /* Hide text input in landscape to preserve map view */
+    }
+
+    .hud-dock {
+        flex-direction: column !important;
+        padding: 8px !important;
+        gap: 10px !important;
+        border-radius: 30px !important;
+        background: rgba(10, 10, 18, 0.8) !important;
+        border: 1px solid rgba(var(--c-accent-rgb), 0.3) !important;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+    }
+
+    .hud-dock-btn {
+        width: 36px !important;
+        height: 36px !important;
+        font-size: 1rem !important;
+    }
+
+    .hud-sep-v {
+        width: 20px !important;
+        height: 1px !important;
+        margin: 2px 0 !important;
+    }
+
+    /* 📊 COMPACT DATA STRIP (LANDSCAPE) */
+    .hud-data-strip {
+        bottom: 8px !important;
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) !important;
+        width: 85% !important;
+        height: 32px !important;
+        padding: 0 15px !important;
+        border-radius: 100px !important;
+        background: rgba(5, 5, 10, 0.8) !important;
+    }
+
+    .data-group .d-label {
+        font-size: 0.65rem !important;
+    }
+
+    .data-group .d-val {
+        font-size: 0.7rem !important;
+    }
+
+    .hud-status-orb {
+        width: 6px !important;
+        height: 6px !important;
+    }
+
+    .tablet-home-bar {
+        bottom: 4px !important;
+    }
+
+    .layer-panel {
+        top: 20px !important;
+        right: 80px !important;
+        width: 280px !important;
+        max-height: calc(100vh - 40px) !important;
+        overflow-y: auto !important;
+        border-radius: 20px !important;
+    }
+
+    .panel-header {
+        padding: 12px 15px !important;
+    }
+
+    .panel-body {
+        padding: 10px 15px !important;
+    }
+
+    .panel-section {
+        margin-bottom: 12px !important;
+    }
+
+
 
     /* 📄 DETAIL PANEL LANDSCAPE OPTIMIZATIONS */
     .detail-panel {
-        margin-top: 0 !important;
-        width: 320px !important;
-        /* Fixed side width for landscape */
-        max-width: 40% !important;
-        height: calc(100% - 60px) !important;
-        position: absolute !important;
-        right: 15px !important;
-        top: 50% !important;
-        transform: translateY(-50%) !important;
-        border-radius: var(--radius-sm) !important;
-        z-index: 100 !important;
-        background: rgba(15, 15, 20, 0.95) !important;
-        /* Lighter background for faster painting */
-        backdrop-filter: none !important;
-        /* Disable heavy blur on mobile to save GPU */
-    }
-
-    .hero-top-bar,
-    .hud-data-strip.imperial,
-    .hero::after {
-        display: none !important;
-        /* Remove heavy assets in landscape to boost speed */
-    }
-
-    #egypt-map {
-        left: 0% !important;
-        top: 0% !important;
-        width: 60% !important;
-        /* Leave room for panel */
-        transform: perspective(1000px) scale(1) !important;
-        /* Simplify transform */
-        filter: none !important;
-        /* Performance boost */
-        shape-rendering: optimizeSpeed !important;
-    }
-
-    .tablet-container {
-        aspect-ratio: auto !important;
-        /* Break ratio for better screen fill */
-        background-image: none !important;
-        /* Hide tablet frame to save memory and space */
-        height: 100% !important;
-    }
-
-    .tablet-screen {
-        border-radius: 0 !important;
-        background: transparent !important;
+        margin-top: 140px !important;
+        width: 70% !important;
+        max-width: 100% !important;
+        height: 100%;
     }
 
     .data-grid,
     .p-data-grid,
     .intel-grid,
     .summary-data-grid {
-        grid-template-columns: repeat(1, 1fr) !important;
-        /* Stack for narrow panel */
-        gap: 8px !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important;
     }
 
     .gov-header {
-        padding: 10px 15px !important;
-        flex-direction: column !important;
-        align-items: flex-start !important;
-        gap: 5px !important;
+        padding: 10px 20px !important;
+        flex-direction: row !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 20px !important;
+        min-height: auto !important;
+    }
+
+    .gov-header-main {
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 10px !important;
     }
 
     .gov-header-main h2 {
-        font-size: 1.1rem !important;
+        font-size: 1.4rem !important;
+        margin: 0 !important;
+    }
+
+    .gov-meta-badges {
+        margin-top: 0 !important;
+    }
+
+    .panel-tabs {
+        margin-bottom: 10px !important;
+        gap: 8px !important;
     }
 
     .tab-btn {
-        padding: 6px 12px !important;
-        font-size: 0.7rem !important;
+        padding: 8px 16px !important;
+        font-size: 0.8rem !important;
+        margin-top: 0 !important;
+    }
+
+    .card-stat {
+        padding: 12px !important;
+    }
+
+    .card-stat .val {
+        font-size: 1rem !important;
     }
 
     .empty-glyph-ring {
@@ -15700,76 +15624,32 @@ html[lang="ar"] .lex-data-table td {
     text-align: right;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1000px) {
 
     .ling-file-row,
     .ling-file-row.reverse {
         flex-direction: column;
-        gap: 15px;
-        margin-bottom: 80px;
+        gap: 20px;
     }
 
     .file-meta {
         width: 100%;
         flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        padding: 0 10px;
-        border-bottom: 1px solid rgba(var(--c-gold-rgb), 0.1);
-        padding-bottom: 15px;
-    }
-
-    .file-no {
-        font-size: 2rem;
+        justify-content: flex-start;
+        padding-left: 20px;
     }
 
     .file-tag {
         writing-mode: horizontal-tb;
         transform: none;
-        background: rgba(var(--c-gold-rgb), 0.1);
-        padding: 4px 12px;
-        border-radius: 4px;
-        font-size: 0.6rem;
     }
 
     .file-content-card {
-        padding: 30px 20px;
-        border-width: 1px !important;
-        border-top: 3px solid var(--c-accent) !important;
-    }
-
-    .card-identity {
-        gap: 20px;
-        margin-bottom: 25px;
-        padding-bottom: 20px;
-    }
-
-    .identity-glyph {
-        width: 60px;
-        height: 60px;
-        font-size: 2.2rem;
-    }
-
-    .identity-text h3 {
-        font-size: 1.8rem;
-    }
-
-    .card-desc {
-        font-size: 1.05rem;
-        margin-bottom: 30px;
+        padding: 40px;
     }
 
     .card-stats {
         grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .stat-box label {
-        font-size: 0.65rem;
-    }
-
-    .stat-box span {
-        font-size: 0.9rem;
     }
 }
 
