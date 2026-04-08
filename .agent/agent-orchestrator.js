@@ -4,7 +4,7 @@
  */
 
 export class EgyptExplorerAgent {
-    constructor(apiKey = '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') {
+    constructor(apiKey = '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') {
         this.apiKey = apiKey;
         this.model = 'openrouter/free'; // Using OpenRouter's free model collection
         this.endpoint = 'https://openrouter.ai/api/v1/chat/completions';
@@ -101,7 +101,7 @@ export class EgyptExplorerAgent {
 
             if (!response.ok) {
                 const errorData = await response.json();
-                console.error("OpenRouter API Error Detail:", errorData);
+                console.error("OpenRouter API Error Detail (Full Object):", JSON.stringify(errorData, null, 2));
                 throw new Error(`API Request Failed: ${response.status} ${response.statusText}`);
             }
 

@@ -5490,6 +5490,7 @@ window.startStoryMode = function () {
 
     const mapEl = document.getElementById('egypt-map');
     const audio = document.getElementById('story-audio');
+    const bgMusic = document.getElementById('story-bg-music');
     const subtitleUI = document.getElementById('story-subtitles');
     const subtitleText = document.getElementById('story-subtitle-text');
 
@@ -5497,6 +5498,28 @@ window.startStoryMode = function () {
 
     if (window.closeAllPanels) window.closeAllPanels();
     subtitleUI.classList.remove('hidden');
+
+    // Start background music with volume boost using Web Audio API
+    if (bgMusic) {
+        if (!window.audioCtx) {
+            window.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            window.bgMusicSource = window.audioCtx.createMediaElementSource(bgMusic);
+            window.bgMusicGain = window.audioCtx.createGain();
+            window.bgMusicSource.connect(window.bgMusicGain);
+            window.bgMusicGain.connect(window.audioCtx.destination);
+        }
+
+        if (window.audioCtx.state === 'suspended') {
+            window.audioCtx.resume();
+        }
+
+        // Set gain to 2.5x (Higher than standard 1.0)
+        window.bgMusicGain.gain.value = 2.5;
+
+        bgMusic.currentTime = 0;
+        const bgPlay = bgMusic.play();
+        if (bgPlay) bgPlay.catch(e => console.log('Background music blocked by browser policy.', e));
+    }
 
     if (audio) {
         audio.currentTime = 0;
@@ -5530,43 +5553,43 @@ window.startStoryMode = function () {
             text: 'سمّاها المصريون القدماء "سپات" — والإغريق من بعدهم سمّوها "نوم". وكانت اثنتين وأربعين مقاطعة، كأضلاع في جسد مصر الحي.\n\nطالما جرى النيل، ستظل الحدود القديمة تنبض تحت كل خريطة جديدة.',
             scale: 1.0, x: 0, y: 0, dur: 20, audio: 'assets/audio/1.mp4'
         },
-        // 2 — ASWAN: Ta-Seti, Nome 1
+        // 2 — SOHAG / ABYDOS
         {
             regions: ['sohag'],
             text: 'بدأت الحكاية من الجنوب، من إقليم ثني (أبيدوس)، حيث نهض الملك "مينا" حاملاً حلمًا عظيمًا، فوحد القطرين وكتب أول سطر في تاريخ الدولة المصرية.',
-            scale: 3.2, x: -20, y: -320, dur: 7, audio: 'assets/audio/2.ogg'
+            scale: 3.2, x: -20, y: -320, dur: 16, audio: 'assets/audio/2.mp4'
         },
-        // 3 — ASWAN + LUXOR: Nome 2, Edfu
+        // 3 — LUXOR / WASIT
         {
             regions: ['luxor'],
             text: 'ومع تعاقب الزمن، وعندما كادت مصر أن تسقط تحت وطأة الغزاة، نهضت واسيت (الأقصر) كقلبٍ نابض بالمقاومة، فخرج منها أبطال طردوا الهكسوس وأسسوا أعظم إمبراطورية عرفها المصريون.',
-            scale: 2.9, x: -15, y: -270, dur: 7, audio: 'assets/audio/3.ogg'
+            scale: 3.5, x: -100, y: -720, dur: 19, audio: 'assets/audio/3.mp4'
         },
-        // 4 — QENA + LUXOR: Nekhen, Waset, Dendara
+        // 4 — ASSIUT / ATEF-KHENT
         {
             regions: ['asyut'],
             text: 'وفي قلب البلاد، وقف أتف-خنت (أسيوط) كميزان القوة، من يسيطر عليه يمتلك مفتاح الحكم، فكان الحارس الصامت لمصير مصر.',
             scale: 2.7, x: -10, y: -200, dur: 14, audio: 'assets/audio/4.ogg'
         },
-        // 5 — QENA solo: Dendara, Nomes 5 & 6
+        // 5 — MEMPHIS / CAIRO / GIZA
         {
-            regions: ['cairo'],
+            regions: ['cairo', 'giza'],
             text: 'أما إنب-حج (منف)، فكانت العقل المدبر؛ عاصمة لا تنام، أدارت شؤون الدولة لقرون طويلة، وحافظت على استقرارها وهيبتها.',
-            scale: 2.8, x: -8, y: -180, dur: 13, audio: 'assets/audio/5.ogg'
+            scale: 3.8, x: -30, y: 620, dur: 13, audio: 'assets/audio/5.ogg'
         },
-        // 6 — SOHAG: Abydos, Nome 7
+        // 6 — SINAI / SEB-PACHDET
         {
-            regions: ['sinai'],
+            regions: ['north-sinai', 'south-sinai'],
             text: 'وعلى الحدود، كانت سب-بحدت (القنطرة/سيناء) بوابة مصر الشرقية، منها عبرت الجيوش، ومنها بدأت رحلات المجد نحو آسيا.',
-            scale: 2.7, x: -5, y: -130, dur: 12, audio: 'assets/audio/6.ogg'
+            scale: 2.5, x: -350, y: 450, dur: 12, audio: 'assets/audio/6.ogg'
         },
-        // 7 — ASYUT: Nomes 8-10
+        // 7 — FAYYUM / NA'R-PEHU
         {
-            regions: ['fayoum'],
+            regions: ['fayyum'],
             text: 'وفي نعر-بيحت (الفيوم)، كتب المصري القديم قصة انتصار من نوع آخر؛ انتصار على الطبيعة، حين حوّل الأرض القاحلة إلى جنة خضراء بنظام ريّ يُعد من أعظم إنجازات العالم القديم.',
-            scale: 2.5, x: 0, y: -60, dur: 16, audio: 'assets/audio/7.ogg'
+            scale: 3.8, x: 120, y: 300, dur: 16, audio: 'assets/audio/7.ogg'
         },
-        // 16 — OUTRO: Full overview
+        // 8 — OUTRO
         {
             regions: [],
             text: 'مصر ليست مجرد أرض تُسكن؛ وأخيرًا، حين خفت بريق قوتها، أشرقت سابو-رسي (صا الحجر) من جديد، لتقود نهضة أخيرة، تطرد الآشوريين، وتعلن للعالم أن روح مصر خالدة لا تموت. 𓋹',
@@ -5619,7 +5642,7 @@ window.startStoryMode = function () {
             scale: scene.scale * tabletScaleFactor,
             x: scene.x * tabletMoveFactor,
             y: scene.y * tabletMoveFactor,
-            duration: scene.dur,
+            duration: 4, // Fast, cinematic transition instead of full scene duration
             ease: i === 0 ? 'power2.out' : (i === scenes.length - 1 ? 'power3.inOut' : 'sine.inOut')
         }, startPos + 0.2);
 
@@ -5630,6 +5653,7 @@ window.startStoryMode = function () {
 window.stopStoryMode = function () {
     isStoryMode = false;
     const audio = document.getElementById('story-audio');
+    const bgMusic = document.getElementById('story-bg-music');
     const subtitleUI = document.getElementById('story-subtitles');
     const mapEl = document.getElementById('egypt-map');
     const pauseIcon = document.getElementById('story-pause-icon');
@@ -5637,6 +5661,7 @@ window.stopStoryMode = function () {
     if (storyTimeline) { storyTimeline.kill(); storyTimeline = null; }
 
     if (audio) { audio.pause(); audio.currentTime = 0; }
+    if (bgMusic) { bgMusic.pause(); bgMusic.currentTime = 0; }
     if (subtitleUI) subtitleUI.classList.add('hidden');
     if (pauseIcon) pauseIcon.textContent = '⏸';
 
@@ -5651,14 +5676,17 @@ window.toggleStoryPause = function () {
     if (!storyTimeline) return;
     const icon = document.getElementById('story-pause-icon');
     const audio = document.getElementById('story-audio');
+    const bgMusic = document.getElementById('story-bg-music');
 
     if (storyTimeline.paused()) {
         storyTimeline.resume();
         if (audio && isStoryMode) audio.play().catch(e => { });
+        if (bgMusic && isStoryMode) bgMusic.play().catch(e => { });
         if (icon) icon.textContent = '⏸';
     } else {
         storyTimeline.pause();
         if (audio) audio.pause();
+        if (bgMusic) bgMusic.pause();
         if (icon) icon.textContent = '▶';
     }
 }
